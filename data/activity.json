@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "asOf": "2026-11-28",
-  "lifetimeContributions": 14529,
-  "lastYearContributions": 10927,
-  "anonymousPrivateLastYear": 10815,
+  "lifetimeContributions": 14550,
+  "lastYearContributions": 10948,
+  "anonymousPrivateLastYear": 10836,
   "days": [
     [
       "2025-11-23",
@@ -1487,7 +1487,7 @@
     ],
     [
       "2026-11-28",
-      14
+      35
     ]
   ]
 }
