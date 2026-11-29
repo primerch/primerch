@@ -67,5 +67,5 @@ text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;font-varia
 <rect x="387.42" y="121.15" width="5.40" height="40.85" rx="1" fill="var(--muted)" opacity="0.66"/>
 <rect x="394.81" y="155.08" width="5.40" height="6.92" rx="1" fill="var(--muted)" opacity="0.66"/>
 <rect x="402.21" y="141.63" width="5.40" height="20.37" rx="1" fill="var(--muted)" opacity="0.66"/>
-<rect x="409.60" y="152.65" width="5.40" height="9.35" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="409.60" y="152.59" width="5.40" height="9.41" rx="1" fill="var(--muted)" opacity="0.66"/>
 <path d="M24 163 H416" stroke="var(--line)"/></svg>

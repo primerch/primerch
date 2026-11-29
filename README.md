@@ -5,7 +5,7 @@
 
 [Portfolio](https://reacherw.com/) · [Upstream history](https://github.com/primerch/primerch/blob/main/HISTORY.md)
 
-**10,949 GitHub contributions in the past year**, including anonymous private activity.
+**10,950 GitHub contributions in the past year**, including anonymous private activity.
 
 ## Selected projects
 
@@ -30,19 +30,19 @@ Public source · [GESP Exam Assessment](https://github.com/primerch/gesp-exam-as
 ## GitHub activity
 
 <picture>
-  <source media="(max-width: 620px), (min-width: 768px) and (max-width: 919px)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/activity-mobile.svg?v=1e1ae171eae2">
-  <img alt="Weekly GitHub activity. Each bar adds up the daily counts shown on the GitHub contribution calendar." src="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/activity.svg?v=b56115954920" width="100%">
+  <source media="(max-width: 620px), (min-width: 768px) and (max-width: 919px)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/activity-mobile.svg?v=39ba4e835490">
+  <img alt="Weekly GitHub activity. Each bar adds up the daily counts shown on the GitHub contribution calendar." src="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/activity.svg?v=dd405d466515" width="100%">
 </picture>
 
-**14,551 lifetime contributions.** The past-year total includes **10,836 anonymous private contributions**.
+**14,552 lifetime contributions.** The past-year total includes **10,836 anonymous private contributions**.
 
 <details>
 <summary>Language breakdown and counting method</summary>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/extended/stats-dark.svg?v=1a5458277f62">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/extended/stats-light.svg?v=c0c4984d84ef">
-  <img alt="GitHub Stats Extended lifetime contributions and public pull requests" src="https://raw.githubusercontent.com/primerch/primerch/main/assets/extended/stats-light.svg?v=c0c4984d84ef" width="400">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/extended/stats-dark.svg?v=f735b08104e3">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/extended/stats-light.svg?v=9da607eb8318">
+  <img alt="GitHub Stats Extended lifetime contributions and public pull requests" src="https://raw.githubusercontent.com/primerch/primerch/main/assets/extended/stats-light.svg?v=9da607eb8318" width="400">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/extended/languages-dark.svg?v=5760d7895376">
