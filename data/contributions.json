@@ -3,10 +3,10 @@
     "number": 34,
     "title": "fix(build): preserve Node canvas bundler directives",
     "url": "https://github.com/ChristopherVR/emf-converter/pull/34",
-    "state": "OPEN",
+    "state": "CLOSED",
     "mergedAt": null,
     "createdAt": "2026-11-27T03:14:31Z",
-    "updatedAt": "2026-11-27T11:45:25Z",
+    "updatedAt": "2026-11-29T01:22:33Z",
     "additions": 16,
     "deletions": 1,
     "repository": {

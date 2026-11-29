@@ -16,7 +16,6 @@ Every public upstream PR, with the most recent merges first. This page refreshes
 
 | Project / PR | Contribution |
 | --- | --- |
-| [ChristopherVR/emf-converter #34](https://github.com/ChristopherVR/emf-converter/pull/34) | fix(build): preserve Node canvas bundler directives |
 | [convex/better-auth #495](https://github.com/convex/better-auth/pull/495) | fix(adapter): allow creation and expiry range filters together |
 | [convex/convex-backend #673](https://github.com/convex/convex-backend/pull/673) | fix(cli): resolve hoisted external packages in workspaces |
 | [convex/better-auth #469](https://github.com/convex/better-auth/pull/469) | fix(adapter): paginate unique session tokens in creation order |
@@ -29,6 +28,7 @@ Every public upstream PR, with the most recent merges first. This page refreshes
 
 | Project / PR | Contribution |
 | --- | --- |
+| [ChristopherVR/emf-converter #34](https://github.com/ChristopherVR/emf-converter/pull/34) | fix(build): preserve Node canvas bundler directives |
 | [opentypejs/opentype.js #882](https://github.com/opentypejs/opentype.js/pull/882) | fix: route ES module consumers to the ESM build |
 | [ChristopherVR/pptx-viewer #184](https://github.com/ChristopherVR/pptx-viewer/pull/184) | fix(animation): preserve authored PowerPoint playback and rendering |
 | [hyperskill/intro-to-github #4126](https://github.com/hyperskill/intro-to-github/pull/4126) | Update README.md |
