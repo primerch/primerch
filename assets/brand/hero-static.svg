@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="592" viewBox="0 0 900 592" role="img" aria-labelledby="title desc">
-<title id="title">Reacher</title><desc id="desc">Reacher. I build SaaS, iOS apps, and tools. Open-source fixes for Convex, OOXML, and emf-converter. GitHub reports 10,951 contributions in the past year. The calendar covers 2025-11-30 through 2026-11-29, with 318 active days. Each bar represents one day. Bar heights use a logarithmic scale.</desc>
+<title id="title">Reacher</title><desc id="desc">Reacher. I build SaaS, iOS apps, and tools. Open-source fixes for Convex, OOXML, and emf-converter. GitHub reports 10,952 contributions in the past year. The calendar covers 2025-11-30 through 2026-11-29, with 318 active days. Each bar represents one day. Bar heights use a logarithmic scale.</desc>
 <style>
 :root{--bg:#f2f7fa;--panel:#e6eff4;--ink:#102238;--muted:#435b71;--accent:#086b57;--line:#b9cbd7}
 @media (prefers-color-scheme:dark){:root{--bg:#0b1421;--panel:#101f2e;--ink:#edf4fc;--muted:#a4b6cb;--accent:#79ffe1;--line:#304657}}
@@ -47,7 +47,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;font-varia
 <g transform="translate(38 322)">
 <rect width="824" height="232" rx="8" fill="var(--panel)" stroke="var(--line)"/>
 <text x="20" y="33" fill="var(--ink)" font-size="25" font-weight="600" text-anchor="start">Past year on GitHub</text>
-<text x="805" y="34" fill="var(--accent)" font-size="26" font-weight="600" text-anchor="end">10,951</text>
+<text x="805" y="34" fill="var(--accent)" font-size="26" font-weight="600" text-anchor="end">10,952</text>
 <text x="805" y="59" fill="var(--muted)" font-size="19" font-weight="400" text-anchor="end">contributions</text>
 <text x="20" y="59" fill="var(--muted)" font-size="19" font-weight="400" text-anchor="start">One bar per day · log scale</text>
 <path d="M20 185.00 H767" stroke="var(--line)"/>
@@ -429,5 +429,5 @@ text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;font-varia
 <rect data-date="2026-11-26" data-count="9" x="759.10" y="146.65" width="1.47" height="38.35" fill="var(--accent)" opacity="0.78"/>
 <rect data-date="2026-11-27" data-count="33" x="761.15" y="126.27" width="1.47" height="58.73" fill="var(--accent)" opacity="0.78"/>
 <rect data-date="2026-11-28" data-count="35" x="763.19" y="125.32" width="1.47" height="59.68" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:1144ms"><rect data-date="2026-11-29" data-count="3" x="765.24" y="161.91" width="1.47" height="23.09" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:1144ms"><rect data-date="2026-11-29" data-count="4" x="765.24" y="158.19" width="1.47" height="26.81" fill="var(--accent)" opacity="0.78"/></g>
 </g></svg>
