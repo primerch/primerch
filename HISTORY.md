@@ -4,6 +4,12 @@
 
 Every public upstream PR, with the most recent merges first. This page refreshes automatically with the profile. A merged PR moves from the open list into the merged history on the next successful sync.
 
+14 pull requests across 9 repositories · 3 merged · 7 open · 4 closed
+
+## Co-authored upstream commits
+
+- **[emf-converter · 1667bee](https://github.com/ChristopherVR/emf-converter/commit/1667beeb78a8466f957a23142879f793e5e83619)** — Co-authored the Node canvas bundling fix and contributed its package regression check ([PR #34](https://github.com/ChristopherVR/emf-converter/pull/34)).
+
 ## Merged contributions
 
 | Project / PR | Contribution | Merged |
@@ -28,9 +34,9 @@ Every public upstream PR, with the most recent merges first. This page refreshes
 
 | Project / PR | Contribution |
 | --- | --- |
-| [ChristopherVR/emf-converter #34](https://github.com/ChristopherVR/emf-converter/pull/34) | fix(build): preserve Node canvas bundler directives |
+| [ChristopherVR/emf-converter #34](https://github.com/ChristopherVR/emf-converter/pull/34) | Add a regression check for Node canvas bundler directives |
 | [opentypejs/opentype.js #882](https://github.com/opentypejs/opentype.js/pull/882) | fix: route ES module consumers to the ESM build |
 | [ChristopherVR/pptx-viewer #184](https://github.com/ChristopherVR/pptx-viewer/pull/184) | fix(animation): preserve authored PowerPoint playback and rendering |
 | [hyperskill/intro-to-github #4126](https://github.com/hyperskill/intro-to-github/pull/4126) | Update README.md |
 
-Public upstream repositories only. The homepage shows the latest ten entries per section; this history has no entry limit. Earlier snapshots remain in this repository's Git history.
+Public upstream repositories only. This history has no entry limit. Earlier snapshots remain in this repository's Git history.

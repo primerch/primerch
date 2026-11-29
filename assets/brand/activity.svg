@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="222" viewBox="0 0 900 222" role="img" aria-labelledby="title desc">
+<title id="title">GitHub contribution calendar</title><desc id="desc">Each bar adds up the daily counts shown in GitHub for one calendar week.</desc>
+<style>
+:root{--bg:#f2f7fa;--panel:#e6eff4;--ink:#102238;--muted:#435b71;--accent:#086b57;--line:#b9cbd7}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1421;--panel:#101f2e;--ink:#edf4fc;--muted:#a4b6cb;--accent:#79ffe1;--line:#304657}}
+text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;font-variant-numeric:tabular-nums}
+.code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+
+</style>
+<rect width="900" height="222" rx="12" fill="var(--bg)"/>
+<text x="38" y="40" fill="var(--ink)" font-size="23" font-weight="600" text-anchor="start">Activity by week</text>
+<text x="862" y="40" fill="var(--muted)" font-size="19" font-weight="400" text-anchor="end">Past year</text>
+<path d="M38 149.5 H862" stroke="var(--line)" opacity=".65"/>
+<path d="M38 123.0 H862" stroke="var(--line)" opacity=".65"/>
+<path d="M38 96.5 H862" stroke="var(--line)" opacity=".65"/>
+<path d="M38 70 H862" stroke="var(--line)" opacity=".65"/>
+<text x="45.77358490566038" y="202" fill="var(--muted)" font-size="18" font-weight="400" text-anchor="start">Nov</text>
+<rect x="86.14" y="168.98" width="12.55" height="7.02" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="101.69" y="172.81" width="12.55" height="3.19" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="117.24" y="172.17" width="12.55" height="3.83" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="132.78" y="172.56" width="12.55" height="3.44" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="148.33" y="174.72" width="12.55" height="1.28" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="163.88" y="173.07" width="12.55" height="2.93" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="179.42" y="171.34" width="12.55" height="4.66" rx="1" fill="var(--muted)" opacity="0.66"/>
+<text x="185.69811320754718" y="202" fill="var(--muted)" font-size="18" font-weight="400" text-anchor="start">Jan</text>
+<rect x="194.97" y="171.92" width="12.55" height="4.08" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="210.52" y="169.24" width="12.55" height="6.76" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="226.07" y="170.77" width="12.55" height="5.23" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="241.61" y="171.73" width="12.55" height="4.27" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="257.16" y="173.51" width="12.55" height="2.49" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="272.71" y="174.47" width="12.55" height="1.53" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="288.25" y="172.30" width="12.55" height="3.70" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="303.80" y="174.72" width="12.55" height="1.28" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="319.35" y="174.02" width="12.55" height="1.98" rx="1" fill="var(--muted)" opacity="0.66"/>
+<text x="325.62264150943395" y="202" fill="var(--muted)" font-size="18" font-weight="400" text-anchor="start">Mar</text>
+<rect x="334.90" y="173.07" width="12.55" height="2.93" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="350.44" y="175.00" width="12.55" height="1.00" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="365.99" y="175.00" width="12.55" height="1.00" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="381.54" y="175.00" width="12.55" height="1.00" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="397.08" y="175.00" width="12.55" height="1.00" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="412.63" y="174.53" width="12.55" height="1.47" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="428.18" y="156.23" width="12.55" height="19.77" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="443.73" y="138.37" width="12.55" height="37.63" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="459.27" y="160.88" width="12.55" height="15.12" rx="1" fill="var(--muted)" opacity="0.66"/>
+<text x="465.54716981132077" y="202" fill="var(--muted)" font-size="18" font-weight="400" text-anchor="start">Jun</text>
+<rect x="474.82" y="165.29" width="12.55" height="10.71" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="490.37" y="169.88" width="12.55" height="6.12" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="505.92" y="168.41" width="12.55" height="7.59" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="521.46" y="172.75" width="12.55" height="3.25" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="537.01" y="162.03" width="12.55" height="13.97" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="552.56" y="174.34" width="12.55" height="1.66" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="568.10" y="174.09" width="12.55" height="1.91" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="583.65" y="170.45" width="12.55" height="5.55" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="599.20" y="172.36" width="12.55" height="3.64" rx="1" fill="var(--muted)" opacity="0.66"/>
+<text x="605.4716981132076" y="202" fill="var(--muted)" font-size="18" font-weight="400" text-anchor="start">Aug</text>
+<rect x="614.75" y="170.77" width="12.55" height="5.23" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="630.29" y="159.48" width="12.55" height="16.52" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="645.84" y="146.02" width="12.55" height="29.98" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="661.39" y="140.54" width="12.55" height="35.46" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="676.93" y="160.88" width="12.55" height="15.12" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="692.48" y="169.05" width="12.55" height="6.95" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="708.03" y="160.50" width="12.55" height="15.50" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="723.58" y="154.95" width="12.55" height="21.05" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="739.12" y="119.56" width="12.55" height="56.44" rx="1" fill="var(--muted)" opacity="0.66"/>
+<text x="745.3962264150944" y="202" fill="var(--muted)" font-size="18" font-weight="400" text-anchor="start">Oct</text>
+<rect x="754.67" y="124.34" width="12.55" height="51.66" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="770.22" y="70.00" width="12.55" height="106.00" rx="1" fill="var(--accent)" opacity="1"/>
+<rect x="785.76" y="119.11" width="12.55" height="56.89" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="801.31" y="128.93" width="12.55" height="47.07" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="816.86" y="168.03" width="12.55" height="7.97" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="832.41" y="152.53" width="12.55" height="23.47" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="847.95" y="165.22" width="12.55" height="10.78" rx="1" fill="var(--muted)" opacity="0.66"/>
+<path d="M38 177 H862" stroke="var(--line)"/></svg>

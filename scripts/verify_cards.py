@@ -16,7 +16,7 @@ for pr in prs:
         raise SystemExit('Private or owned PR records must not be published in the upstream dataset')
 
 files = [ROOT / f'assets/extended/{name}-{theme}.svg' for theme in ('dark', 'light') for name in ('stats', 'languages')]
-files += [ROOT / f'assets/brand/{name}-{theme}{size}.svg' for name in ('hero', 'products', 'activity') for theme in ('dark', 'light') for size in ('', '-mobile')]
+files += [ROOT / f'assets/brand/{name}{size}.svg' for name in ('hero', 'activity') for size in ('', '-mobile')]
 for path in files:
     root = ET.parse(path).getroot()
     if root.tag != SVG + 'svg':

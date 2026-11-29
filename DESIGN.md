@@ -1,43 +1,42 @@
 ---
 name: Reacher GitHub profile
-description: A bold public portfolio built around products and accepted upstream work.
+description: A public portfolio for SaaS, iOS apps, tools, and open-source work.
 colors:
-  midnight: "#080e18"
+  midnight: "#0b1421"
+  night-panel: "#101f2e"
   ice: "#edf4fc"
   slate: "#a4b6cb"
   mint: "#79ffe1"
-  night-line: "#26364c"
-  paper: "#f5f8fc"
+  night-line: "#304657"
+  paper: "#f2f7fa"
+  day-panel: "#e6eff4"
   ink: "#102238"
-  steel: "#50647d"
+  steel: "#435b71"
   forest: "#086b57"
-  day-line: "#d5dfeb"
+  day-line: "#b9cbd7"
 typography:
   wordmark:
     fontFamily: Space Grotesk
     fontWeight: 700
   statement:
     fontFamily: "-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"
-    fontSize: 27px
+    fontSize: 39px
     fontWeight: 500
   description:
     fontFamily: "-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"
-    fontSize: 18px
+    fontSize: 21px
     fontWeight: 400
 rounded:
   panel: 12px
 spacing:
-  panel-inset: 32px
+  wide-inset: 38px
+  narrow-inset: 24px
 components:
   brand-panel:
     backgroundColor: "{colors.midnight}"
     textColor: "{colors.ice}"
     rounded: "{rounded.panel}"
-  statistics-dark:
-    backgroundColor: "{colors.midnight}"
-    textColor: "{colors.ice}"
-    rounded: "{rounded.panel}"
-  statistics-light:
+  brand-panel-light:
     backgroundColor: "{colors.paper}"
     textColor: "{colors.ink}"
     rounded: "{rounded.panel}"
@@ -47,52 +46,39 @@ components:
 
 ## Overview
 
-**Creative North Star: "Built and accepted"**
+**Creative North Star — Products across platforms**
 
-A confident contributor portfolio. Large custom lettering establishes Reacher's identity; real products and accepted upstream fixes supply its substance. The surrounding GitHub interface stays native.
+The profile introduces Reacher as a builder of SaaS, iOS apps, and other tools. The hero brings a browser window, a phone, and a terminal into one illustration. Project pages and upstream records are native links visitors can open directly.
 
-The visual character comes from clear typography, a midnight canvas, and mint contribution paths. All public copy is English. Product descriptions use the approved facts, and metrics state their time window and privacy scope.
-
-**Key Characteristics:**
-
-- Outlined Space Grotesk lettering.
-- Branch drawings tied to verified public merges.
-- A consistent midnight finish for responsive brand artwork.
-- Native links, tables, and expandable methodology.
+Public copy is English. Product descriptions use approved public information, and metrics state their time window and privacy scope. Native headings and a short list keep the projects and upstream work readable on a phone.
 
 ## Colors
 
-Mint marks contribution paths and the largest activity bar. Ice and slate provide the primary and secondary text hierarchy on midnight. Statistics cards use forest, ink, steel, and paper in GitHub's light theme; borders use the corresponding night or day line.
-
-**The Evidence Rule.** Accent color emphasizes real contribution data and accepted fixes.
+Mint and forest draw signals in the hero illustration and mark the busiest week in the contribution chart. Ice and ink carry primary text. Slate and steel carry supporting text. The Stats Extended cards retain their own matched light and dark palettes.
 
 ## Typography
 
-Space Grotesk at weight 700 is converted to SVG paths for the REACHER and product wordmarks. Its original SIL Open Font License is retained in `assets/brand/OFL.txt`; no font download is required at runtime.
-
-SVG statements and descriptions use the platform sans stack. The token sizes describe their SVG coordinate space; the artwork scales within GitHub's README container. Readable native Markdown repeats the key totals and explains the charts.
+The REACHER wordmark uses outlined Space Grotesk. Its license is in `assets/brand/OFL.txt`. The illustration uses a system sans for prose and a monospace face for the terminal command. Native Markdown exposes project names, links, and key totals as text.
 
 ## Layout
 
-Brand panels use a shared inset. The desktop hero is an asymmetric wordmark and three-branch composition (900 by 288). At widths of 600px or less, it changes to a compact composition (440 by 312). Product panels change from three columns to three stacked rows. The activity chart also has a dedicated narrow composition.
+The desktop hero places the introduction beside the illustration on a 900 × 332 canvas. Phones and tablets where GitHub's sidebar narrows the README use a 440 × 512 canvas with the illustration below the introduction. The contribution chart has the same wide and narrow widths.
 
-GitHub rewrites media queries containing `prefers-color-scheme`, dropping combined width conditions. Brand artwork therefore uses width-only picture sources and a stable midnight finish. Stats Extended cards use separate theme-only sources. Do not combine these conditions or put a picture inside a link: both patterns failed on the actual GitHub renderer.
-
-Stats cards share aligned canvases and display at up to 400px each, wrapping on narrow screens. Image URLs include content hashes so freshly updated copy and chart values stay consistent through caching.
+The custom artwork uses width-only `picture` sources and switches its palette inside the SVG. Stats Extended cards use theme-only sources. Artwork URLs include content hashes so the pictures and text refresh together.
 
 ## Elevation & Depth
 
-The custom artwork has no shadows. Quiet borders and the difference between the native GitHub frame and the artwork establish depth. All custom charts and contribution paths are static.
+Flat surfaces and quiet borders define the illustration. A line on the phone brightens once when motion is enabled. Reduced-motion mode shows the line at full contrast.
 
 ## Shapes
 
-Panels use gently curved corners. Fine dividers separate products; circular nodes connect accepted fixes to their originating contribution path. The geometry describes contribution relationships.
+Each surface has recognizable geometry. The browser uses a wide frame with a tab bar. The phone uses a tall rounded frame. The foreground terminal uses a short command line.
 
 ## Components
 
-The signature hero draws only verified public upstream merges. The product panel contains the three approved summaries and no private repository links. The monthly chart groups anonymous calendar counts, with partial boundary months disclosed in its accessible description and methodology.
+The hero uses schematic windows. Contribution bars group GitHub's visible daily calendar into Monday-start weeks. The first and last weeks can be partial.
 
-The official Stats Extended cards retain their generated numbers. A local preparation step clarifies public PR labels and aligns the outer canvases without changing data. Native Markdown links, tables, headings, and details retain GitHub's focus, hover, and disclosure behavior.
+The overview shows the latest accepted changes and links to the full ledger. Co-authored commits have their own links and do not enter GitHub's merged PR total. The Stats Extended charts and counting method open in a native disclosure.
 
 ## Do's and Don'ts
 

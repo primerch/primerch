@@ -6,7 +6,7 @@ from xml.etree import ElementTree as ET
 from anonymous_activity import validate_activity
 from test_update_profile import pr
 from update_profile import render
-from visuals import build_visuals, hero, PALETTES
+from visuals import build_visuals
 
 
 def activity():
@@ -67,7 +67,10 @@ class AnonymousActivityTests(unittest.TestCase):
             target = Path(directory)
             for data in states:
                 build_visuals([] if data['lifetimeContributions'] == 0 else [pr()], data, target)
-                self.assertEqual(len(list(target.glob('*.svg'))), 12)
+                self.assertEqual(
+                    {path.name for path in target.glob('*.svg')},
+                    {'hero.svg', 'hero-mobile.svg', 'activity.svg', 'activity-mobile.svg'},
+                )
                 for path in target.glob('*.svg'):
                     root = ET.parse(path).getroot()
                     self.assertEqual(root.tag, '{http://www.w3.org/2000/svg}svg')

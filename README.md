@@ -1,98 +1,64 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/hero-dark-mobile.svg?v=5a22e96602fe">
-  <img alt="Reacher. Build products. Give fixes back. Selected verified upstream merges." src="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/hero-dark.svg?v=fed772d9f000" width="100%">
+  <source media="(max-width: 620px), (min-width: 768px) and (max-width: 919px)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/hero-mobile.svg?v=06da6c7f1590">
+  <img alt="Reacher. I build SaaS, iOS apps, and tools. Open-source fixes for Convex, OOXML, and emf-converter. The drawing shows a browser window, a phone, and a terminal." src="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/hero.svg?v=43a307cd0b9f" width="100%">
 </picture>
 
-**14,551 lifetime contributions.** Public work and anonymous private activity, counted together.
+[Portfolio](https://reacherw.com/) · [Upstream history](https://github.com/primerch/primerch/blob/main/HISTORY.md)
 
-[Merged upstream (3)](https://github.com/pulls?q=is%3Apr%20author%3Aprimerch%20is%3Apublic%20-user%3Aprimerch%20is%3Amerged%20sort%3Aupdated-desc) · [Open PRs (7)](https://github.com/pulls?q=is%3Apr%20author%3Aprimerch%20is%3Apublic%20-user%3Aprimerch%20is%3Aopen%20sort%3Aupdated-desc) · [Full contribution history](https://github.com/primerch/primerch/blob/main/HISTORY.md)
+**10,949 GitHub contributions in the past year**, including anonymous private activity.
 
-## Built by me
+## Selected projects
+
+- **[Blink Approval](https://www.blinkapproval.com/)** — Share drafts with clients, collect feedback, and approve revisions.
+- **[SupaSchool](https://supaschool.org/)** — Assign coding problems, judge submissions, and review homework. [Classroom walkthrough](https://reacherw.com/?project=supaschool)
+- **[Imminfo](https://imminfo.com.au/)** — An immigration information website with multilingual assessment forms.
+- **[BarPilot](https://reacherw.com/?project=barpilot)** — Practice written law exam answers and see which sentences earned marks.
+
+Public source · [GESP Exam Assessment](https://github.com/primerch/gesp-exam-assessment) · [Purrge Website](https://github.com/primerch/purrge-website)
+
+## Upstream contributions
+
+**3 pull requests merged across 3 projects** · [7 open](https://github.com/pulls?q=is%3Apr%20author%3Aprimerch%20is%3Apublic%20-user%3Aprimerch%20is%3Aopen%20sort%3Aupdated-desc)
+
+- **[emf-converter · 1667bee](https://github.com/ChristopherVR/emf-converter/commit/1667beeb78a8466f957a23142879f793e5e83619)** — Co-authored the Node canvas bundling fix and contributed its package regression check ([PR #34](https://github.com/ChristopherVR/emf-converter/pull/34)).
+- **[convex/rag #120](https://github.com/convex/rag/pull/120)** — Fix a type-only import for build compatibility.
+- **[ChristopherVR/ooxml #241](https://github.com/ChristopherVR/ooxml/pull/241)** — Preserve fills and strokes after PPTX animations.
+- **[ChristopherVR/pptx-viewer #185](https://github.com/ChristopherVR/pptx-viewer/pull/185)** — Restore authored PowerPoint playback and rendering.
+
+[All public upstream pull requests](https://github.com/primerch/primerch/blob/main/HISTORY.md)
+
+## GitHub activity
 
 <picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/products-dark-mobile.svg?v=35b30f45315f">
-  <img alt="SupaSchool: a teaching and learning platform. Imminfo: an immigration information website. Blink Approval: a homework review interface." src="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/products-dark.svg?v=c8ba629feae3" width="100%">
+  <source media="(max-width: 620px), (min-width: 768px) and (max-width: 919px)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/activity-mobile.svg?v=1e1ae171eae2">
+  <img alt="Weekly GitHub activity. Each bar adds up the daily counts shown on the GitHub contribution calendar." src="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/activity.svg?v=b56115954920" width="100%">
 </picture>
 
-Source stays private. Also on GitHub: [GESP Exam Assessment](https://github.com/primerch/gesp-exam-assessment) · [Purrge Website](https://github.com/primerch/purrge-website).
+**14,551 lifetime contributions.** The past-year total includes **10,836 anonymous private contributions**.
 
-## GitHub, in numbers
+<details>
+<summary>Language breakdown and counting method</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/extended/stats-dark.svg?v=1a5458277f62">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/extended/stats-light.svg?v=c0c4984d84ef">
-  <img alt="GitHub Stats Extended: lifetime contributions including anonymous private work; public pull requests and merged PRs" src="https://raw.githubusercontent.com/primerch/primerch/main/assets/extended/stats-light.svg?v=c0c4984d84ef" width="400">
+  <img alt="GitHub Stats Extended lifetime contributions and public pull requests" src="https://raw.githubusercontent.com/primerch/primerch/main/assets/extended/stats-light.svg?v=c0c4984d84ef" width="400">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/extended/languages-dark.svg?v=5760d7895376">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/extended/languages-light.svg?v=05e5df4e2e73">
-  <img alt="GitHub Stats Extended: language distribution by public source-code bytes; private code excluded" src="https://raw.githubusercontent.com/primerch/primerch/main/assets/extended/languages-light.svg?v=05e5df4e2e73" width="400">
+  <img alt="GitHub Stats Extended language distribution by public source-code bytes" src="https://raw.githubusercontent.com/primerch/primerch/main/assets/extended/languages-light.svg?v=05e5df4e2e73" width="400">
 </picture>
 
-Lifetime contributions include anonymous private activity. The language chart covers public source code.
-
-<picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/activity-dark-mobile.svg?v=95f03f4e4092">
-  <img alt="10,949 contributions over the past year, including 10,836 anonymous private contributions" src="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/activity-dark.svg?v=2478e0374f2d" width="100%">
-</picture>
-
-**10,949 contributions in the past year**, including **10,836 anonymous private contributions**. Private repository names, commits, and source code stay private.
-
-## Accepted upstream
-
-**3 pull requests merged across 3 projects** · 7 open
-
-| Project / PR | Contribution | Merged |
-| --- | --- | --- |
-| [rag #120](https://github.com/convex/rag/pull/120) | Fix a type-only import for build compatibility | 2026-11-04 |
-| [ooxml #241](https://github.com/ChristopherVR/ooxml/pull/241) | Preserve fills and strokes after PPTX animations | 2026-11-03 |
-| [pptx-viewer #185](https://github.com/ChristopherVR/pptx-viewer/pull/185) | Restore authored PowerPoint playback and rendering | 2026-08-30 |
-
-Merged code changes: **+4,907 / −491 lines**
-
-<details>
-<summary>7 open upstream pull requests</summary>
-
-| Project / PR | Contribution |
-| --- | --- |
-| [better-auth #495](https://github.com/convex/better-auth/pull/495) | fix(adapter): allow creation and expiry range filters together |
-| [convex-backend #673](https://github.com/convex/convex-backend/pull/673) | fix(cli): resolve hoisted external packages in workspaces |
-| [better-auth #469](https://github.com/convex/better-auth/pull/469) | fix(adapter): paginate unique session tokens in creation order |
-| [better-auth #460](https://github.com/convex/better-auth/pull/460) | Keep token refresh pending during temporary outages |
-| [opentype.js #883](https://github.com/opentypejs/opentype.js/pull/883) | Route ES module consumers to the ESM build |
-| [convex-backend #631](https://github.com/convex/convex-backend/pull/631) | Fix auth configuration races during token retrieval |
-| [monaco-vim #176](https://github.com/brijeshb42/monaco-vim/pull/176) | Handle Vim keys before native editor shortcuts |
-
-</details>
-
-<details>
-<summary>How the numbers work</summary>
-
-- **Lifetime contributions** count qualifying GitHub activity across all contribution years, including the anonymized private activity shared on my profile.
-- **Past-year activity** covers GitHub's trailing-year contribution calendar. Boundary months in the monthly chart are partial.
+- **Lifetime contributions** include the anonymized private activity shared on my GitHub profile.
+- **Past-year activity** uses GitHub's reported total. Each bar adds up the contribution calendar's visible daily counts for a week starting Monday. Boundary weeks can be partial.
 - **Anonymous private contributions** are aggregate activity counts. No private repository names, commit messages, paths, or code are published.
-- **Public PRs** and **Public merged PRs** on the Stats Extended card cover public repositories. The upstream section below the charts specifically excludes my own repositories.
-- **Public language mix** counts public code bytes, excluding forks and this profile automation repository. It does not measure proficiency or expose private code.
-- **Merged code changes** sum accepted upstream PR diffs, including tests. They are not a deduplicated count of authored lines.
+- **Public PRs** on the Stats Extended card cover all public repositories. The upstream section counts public repositories owned by others.
+- **Public language mix** measures source-code bytes in public repositories, excluding forks and this profile repository.
+- **Merged code changes** total **+4,907 / −491 lines** across merged upstream PR diffs, including tests.
 
-Statistics are generated by [GitHub Stats Extended](https://github.com/stats-organization/github-stats-extended) with its [official Action](https://github.com/stats-organization/github-readme-stats-action). Saved charts stay visible between updates. [GitHub's contribution rules](https://docs.github.com/en/account-and-profile/reference/profile-contributions-reference).
-
-</details>
-
-<details>
-<summary>Full public upstream totals and closed PRs</summary>
-
-14 PRs submitted to 9 public upstream repositories: 3 merged, 7 open, 4 closed without merging.
-
-| Project / PR | Contribution |
-| --- | --- |
-| [emf-converter #34](https://github.com/ChristopherVR/emf-converter/pull/34) | fix(build): preserve Node canvas bundler directives |
-| [opentype.js #882](https://github.com/opentypejs/opentype.js/pull/882) | fix: route ES module consumers to the ESM build |
-| [pptx-viewer #184](https://github.com/ChristopherVR/pptx-viewer/pull/184) | fix(animation): preserve authored PowerPoint playback and rendering |
-| [intro-to-github #4126](https://github.com/hyperskill/intro-to-github/pull/4126) | Update README.md |
-
-These PR totals count public upstream repositories. My own repositories and private PRs are excluded here; anonymous private activity is included in the contribution totals above. Closed PRs are not counted as merged.
+Statistics are generated by [GitHub Stats Extended](https://github.com/stats-organization/github-stats-extended) with its [official Action](https://github.com/stats-organization/github-readme-stats-action). [GitHub's contribution rules](https://docs.github.com/en/account-and-profile/reference/profile-contributions-reference).
 
 </details>
 
-<sub>Data refreshed 2026-11-29 · Latest PR activity: 2026-11-29 09:22 UTC+8 · [Hourly sync](https://github.com/primerch/primerch/actions/workflows/update-profile.yml)</sub>
+<sub>Activity updated 2026-11-29 · Latest PR activity: 2026-11-29 09:22 UTC+8 · [Activity workflow](https://github.com/primerch/primerch/actions/workflows/update-profile.yml)</sub>

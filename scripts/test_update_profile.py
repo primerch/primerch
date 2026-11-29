@@ -33,6 +33,20 @@ class ProfileTests(unittest.TestCase):
         self.assertIn("+10 / −2 lines", output)
         self.assertIn("2026-11-04", output)  # Shanghai date crosses midnight.
 
+    def test_coauthored_upstream_commit_credits_closed_pr_without_counting_it_as_merged(self):
+        proposal = pr("CLOSED", owner="ChristopherVR")
+        proposal["number"] = 34
+        proposal["url"] = "https://github.com/ChristopherVR/emf-converter/pull/34"
+        proposal["repository"]["nameWithOwner"] = "ChristopherVR/emf-converter"
+        commit = "https://github.com/ChristopherVR/emf-converter/commit/1667beeb78a8466f957a23142879f793e5e83619"
+        output = render([proposal])
+        self.assertIn(commit, output)
+        self.assertIn("0 pull requests merged across 0 projects", output)
+        history = render_history([proposal])
+        self.assertIn("## Co-authored upstream commits", history)
+        self.assertIn(commit, history)
+        self.assertIn("No pull requests here yet.", history.split("## Merged contributions")[1])
+
     def test_titles_cannot_break_table_or_add_html(self):
         self.assertEqual(text("a|b\n<script>[x]"), "a\\|b &lt;script&gt;\\[x\\]")
 

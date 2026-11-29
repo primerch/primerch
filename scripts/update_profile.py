@@ -5,6 +5,7 @@ import hashlib
 import os
 import sys
 from datetime import datetime
+from html import escape
 from pathlib import Path
 from urllib.parse import quote
 from urllib.request import Request, urlopen
@@ -28,6 +29,7 @@ query($login:String!, $cursor:String) {
 
 # Human summaries of already-public PRs. Future contributions fall back to their titles.
 SUMMARIES = {
+    "https://github.com/ChristopherVR/emf-converter/pull/34": "Add a regression check for Node canvas bundler directives",
     "https://github.com/convex/rag/pull/120": "Fix a type-only import for build compatibility",
     "https://github.com/ChristopherVR/ooxml/pull/241": "Preserve fills and strokes after PPTX animations",
     "https://github.com/ChristopherVR/pptx-viewer/pull/185": "Restore authored PowerPoint playback and rendering",
@@ -35,6 +37,13 @@ SUMMARIES = {
     "https://github.com/convex/better-auth/pull/460": "Keep token refresh pending during temporary outages",
     "https://github.com/convex/convex-backend/pull/631": "Fix auth configuration races during token retrieval",
     "https://github.com/brijeshb42/monaco-vim/pull/176": "Handle Vim keys before native editor shortcuts",
+}
+
+COAUTHORED_COMMITS = {
+    "https://github.com/ChristopherVR/emf-converter/pull/34": (
+        "1667beeb78a8466f957a23142879f793e5e83619",
+        "Co-authored the Node canvas bundling fix and contributed its package regression check",
+    ),
 }
 
 
@@ -105,28 +114,41 @@ def rows(prs, merged=False, limit=10, full_names=False):
     return headers + "\n".join(output) + "\n"
 
 
+def coauthored_rows(prs):
+    output = []
+    for pr in prs:
+        entry = COAUTHORED_COMMITS.get(pr["url"])
+        if entry is None:
+            continue
+        sha, summary = entry
+        repository = pr["repository"]["nameWithOwner"]
+        project = text(repository.split("/", 1)[1])
+        commit_url = f"https://github.com/{repository}/commit/{sha}"
+        output.append(f"- **[{project} · {sha[:7]}]({commit_url})** — {summary} ([PR #{pr['number']}]({pr['url']})).")
+    return "\n".join(output)
+
+
 def artwork(name, alt, width="100%", category='brand', responsive=True):
     base = f"https://raw.githubusercontent.com/{LOGIN}/{LOGIN}/main/assets"
 
-    def asset(theme, mobile=False):
-        filename = f"{name}-{theme}{'-mobile' if mobile else ''}.svg"
+    def asset(suffix=''):
+        filename = f"{name}{suffix}.svg"
         path = ROOT / 'assets' / category / filename
         version = hashlib.sha256(path.read_bytes()).hexdigest()[:12] if path.is_file() else 'pending'
         return f'{base}/{category}/{filename}?v={version}'
 
+    alt = escape(alt, quote=True)
     if responsive:
-        # GitHub drops width conditions when rewriting theme media queries.
-        # Brand panels keep a consistent midnight finish in either host theme;
-        # a width-only source preserves their mobile composition. Stats cards
-        # below use GitHub's supported theme-only picture sources.
+        # Keep viewport selection in HTML and theme selection inside the SVG.
+        # At 768px GitHub restores the sidebar and the README gets narrower.
         return f'''<picture>
-  <source media="(max-width: 600px)" srcset="{asset('dark', True)}">
-  <img alt="{alt}" src="{asset('dark')}" width="{width}">
+  <source media="(max-width: 620px), (min-width: 768px) and (max-width: 919px)" srcset="{asset('-mobile')}">
+  <img alt="{alt}" src="{asset()}" width="{width}">
 </picture>'''
     return f'''<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="{asset('dark')}">
-  <source media="(prefers-color-scheme: light)" srcset="{asset('light')}">
-  <img alt="{alt}" src="{asset('light')}" width="{width}">
+  <source media="(prefers-color-scheme: dark)" srcset="{asset('-dark')}">
+  <source media="(prefers-color-scheme: light)" srcset="{asset('-light')}">
+  <img alt="{alt}" src="{asset('-light')}" width="{width}">
 </picture>'''
 
 
@@ -134,7 +156,6 @@ def render(prs, activity=None):
     prs = public_external(prs)
     merged = sorted((pr for pr in prs if pr["state"] == "MERGED"), key=lambda pr: pr["mergedAt"], reverse=True)
     opened = sorted((pr for pr in prs if pr["state"] == "OPEN"), key=lambda pr: pr["updatedAt"], reverse=True)
-    closed = sorted((pr for pr in prs if pr["state"] == "CLOSED"), key=lambda pr: pr["updatedAt"], reverse=True)
     merged_projects = len({pr["repository"]["nameWithOwner"] for pr in merged})
     additions = sum(pr["additions"] for pr in merged)
     deletions = sum(pr["deletions"] for pr in merged)
@@ -143,67 +164,62 @@ def render(prs, activity=None):
     activity = activity or {'lifetimeContributions': 0, 'lastYearContributions': 0, 'anonymousPrivateLastYear': 0, 'asOf': 'not yet refreshed'}
     pr_word = 'pull request' if len(merged) == 1 else 'pull requests'
     project_word = 'project' if merged_projects == 1 else 'projects'
-    return f"""{artwork('hero', 'Reacher. Build products. Give fixes back. Selected verified upstream merges.')}
+    accepted = [
+        f"- **[{text(pr['repository']['nameWithOwner'])} #{pr['number']}]({pr['url']})** — {text(SUMMARIES.get(pr['url'], pr['title']))}."
+        for pr in merged[:10]
+    ]
+    coauthored = coauthored_rows(prs)
+    if coauthored:
+        accepted.insert(0, coauthored)
+    accepted_text = '\n'.join(accepted) or 'No accepted upstream changes yet.'
+    history = f'https://github.com/{LOGIN}/{LOGIN}/blob/main/HISTORY.md'
+    return f"""{artwork('hero', 'Reacher. I build SaaS, iOS apps, and tools. Open-source fixes for Convex, OOXML, and emf-converter. The drawing shows a browser window, a phone, and a terminal.')}
 
-**{activity['lifetimeContributions']:,} lifetime contributions.** Public work and anonymous private activity, counted together.
+[Portfolio](https://reacherw.com/) · [Upstream history]({history})
 
-[Merged upstream ({len(merged)})]({search('is:merged sort:updated-desc')}) · [Open PRs ({len(opened)})]({search('is:open sort:updated-desc')}) · [Full contribution history](https://github.com/{LOGIN}/{LOGIN}/blob/main/HISTORY.md)
+**{activity['lastYearContributions']:,} GitHub contributions in the past year**, including anonymous private activity.
 
-## Built by me
+## Selected projects
 
-{artwork('products', 'SupaSchool: a teaching and learning platform. Imminfo: an immigration information website. Blink Approval: a homework review interface.')}
+- **[Blink Approval](https://www.blinkapproval.com/)** — Share drafts with clients, collect feedback, and approve revisions.
+- **[SupaSchool](https://supaschool.org/)** — Assign coding problems, judge submissions, and review homework. [Classroom walkthrough](https://reacherw.com/?project=supaschool)
+- **[Imminfo](https://imminfo.com.au/)** — An immigration information website with multilingual assessment forms.
+- **[BarPilot](https://reacherw.com/?project=barpilot)** — Practice written law exam answers and see which sentences earned marks.
 
-Source stays private. Also on GitHub: [GESP Exam Assessment](https://github.com/{LOGIN}/gesp-exam-assessment) · [Purrge Website](https://github.com/{LOGIN}/purrge-website).
+Public source · [GESP Exam Assessment](https://github.com/{LOGIN}/gesp-exam-assessment) · [Purrge Website](https://github.com/{LOGIN}/purrge-website)
 
-## GitHub, in numbers
+## Upstream contributions
 
-{artwork('stats', 'GitHub Stats Extended: lifetime contributions including anonymous private work; public pull requests and merged PRs', '400', 'extended', False)}
-{artwork('languages', 'GitHub Stats Extended: language distribution by public source-code bytes; private code excluded', '400', 'extended', False)}
+**{len(merged)} {pr_word} merged across {merged_projects} {project_word}** · [{len(opened)} open]({search('is:open sort:updated-desc')})
 
-Lifetime contributions include anonymous private activity. The language chart covers public source code.
+{accepted_text}
 
-{artwork('activity', f"{activity['lastYearContributions']:,} contributions over the past year, including {activity['anonymousPrivateLastYear']:,} anonymous private contributions")}
+[All public upstream pull requests]({history})
 
-**{activity['lastYearContributions']:,} contributions in the past year**, including **{activity['anonymousPrivateLastYear']:,} anonymous private contributions**. Private repository names, commits, and source code stay private.
+## GitHub activity
 
-## Accepted upstream
+{artwork('activity', 'Weekly GitHub activity. Each bar adds up the daily counts shown on the GitHub contribution calendar.')}
 
-**{len(merged)} {pr_word} merged across {merged_projects} {project_word}** · {len(opened)} open
-
-{rows(merged, merged=True)}
-Merged code changes: **+{additions:,} / −{deletions:,} lines**
+**{activity['lifetimeContributions']:,} lifetime contributions.** The past-year total includes **{activity['anonymousPrivateLastYear']:,} anonymous private contributions**.
 
 <details>
-<summary>{len(opened)} open upstream pull requests</summary>
+<summary>Language breakdown and counting method</summary>
 
-{rows(opened)}
-</details>
+{artwork('stats', 'GitHub Stats Extended lifetime contributions and public pull requests', '400', 'extended', False)}
+{artwork('languages', 'GitHub Stats Extended language distribution by public source-code bytes', '400', 'extended', False)}
 
-<details>
-<summary>How the numbers work</summary>
-
-- **Lifetime contributions** count qualifying GitHub activity across all contribution years, including the anonymized private activity shared on my profile.
-- **Past-year activity** covers GitHub's trailing-year contribution calendar. Boundary months in the monthly chart are partial.
+- **Lifetime contributions** include the anonymized private activity shared on my GitHub profile.
+- **Past-year activity** uses GitHub's reported total. Each bar adds up the contribution calendar's visible daily counts for a week starting Monday. Boundary weeks can be partial.
 - **Anonymous private contributions** are aggregate activity counts. No private repository names, commit messages, paths, or code are published.
-- **Public PRs** and **Public merged PRs** on the Stats Extended card cover public repositories. The upstream section below the charts specifically excludes my own repositories.
-- **Public language mix** counts public code bytes, excluding forks and this profile automation repository. It does not measure proficiency or expose private code.
-- **Merged code changes** sum accepted upstream PR diffs, including tests. They are not a deduplicated count of authored lines.
+- **Public PRs** on the Stats Extended card cover all public repositories. The upstream section counts public repositories owned by others.
+- **Public language mix** measures source-code bytes in public repositories, excluding forks and this profile repository.
+- **Merged code changes** total **+{additions:,} / −{deletions:,} lines** across merged upstream PR diffs, including tests.
 
-Statistics are generated by [GitHub Stats Extended](https://github.com/stats-organization/github-stats-extended) with its [official Action](https://github.com/stats-organization/github-readme-stats-action). Saved charts stay visible between updates. [GitHub's contribution rules](https://docs.github.com/en/account-and-profile/reference/profile-contributions-reference).
-
-</details>
-
-<details>
-<summary>Full public upstream totals and closed PRs</summary>
-
-{len(prs)} PRs submitted to {len({pr['repository']['nameWithOwner'] for pr in prs})} public upstream repositories: {len(merged)} merged, {len(opened)} open, {len(closed)} closed without merging.
-
-{rows(closed)}
-These PR totals count public upstream repositories. My own repositories and private PRs are excluded here; anonymous private activity is included in the contribution totals above. Closed PRs are not counted as merged.
+Statistics are generated by [GitHub Stats Extended](https://github.com/stats-organization/github-stats-extended) with its [official Action](https://github.com/stats-organization/github-readme-stats-action). [GitHub's contribution rules](https://docs.github.com/en/account-and-profile/reference/profile-contributions-reference).
 
 </details>
 
-<sub>Data refreshed {activity['asOf']} · {latest_pr} · [Hourly sync](https://github.com/{LOGIN}/{LOGIN}/actions/workflows/update-profile.yml)</sub>
+<sub>Activity updated {activity['asOf']} · {latest_pr} · [Activity workflow](https://github.com/{LOGIN}/{LOGIN}/actions/workflows/update-profile.yml)</sub>
 """
 
 
@@ -212,13 +228,17 @@ def render_history(prs):
     merged = sorted((pr for pr in prs if pr["state"] == "MERGED"), key=lambda pr: pr["mergedAt"], reverse=True)
     opened = sorted((pr for pr in prs if pr["state"] == "OPEN"), key=lambda pr: pr["updatedAt"], reverse=True)
     closed = sorted((pr for pr in prs if pr["state"] == "CLOSED"), key=lambda pr: pr["updatedAt"], reverse=True)
+    coauthored = coauthored_rows(prs)
+    coauthored_section = f"## Co-authored upstream commits\n\n{coauthored}\n\n" if coauthored else ''
     return f"""# Contribution history
 
 [Back to my profile](https://github.com/{LOGIN})
 
 Every public upstream PR, with the most recent merges first. This page refreshes automatically with the profile. A merged PR moves from the open list into the merged history on the next successful sync.
 
-## Merged contributions
+{len(prs)} pull requests across {len({pr['repository']['nameWithOwner'] for pr in prs})} repositories · {len(merged)} merged · {len(opened)} open · {len(closed)} closed
+
+{coauthored_section}## Merged contributions
 
 {rows(merged, merged=True, limit=None, full_names=True)}
 ## Open pull requests
@@ -227,7 +247,7 @@ Every public upstream PR, with the most recent merges first. This page refreshes
 ## Closed without merging
 
 {rows(closed, limit=None, full_names=True)}
-Public upstream repositories only. The homepage shows the latest ten entries per section; this history has no entry limit. Earlier snapshots remain in this repository's Git history.
+Public upstream repositories only. This history has no entry limit. Earlier snapshots remain in this repository's Git history.
 """
 
 
@@ -238,6 +258,7 @@ def main():
         from visuals import build_visuals
         build_visuals(prs, activity)
         (ROOT / 'README.md').write_text(render(prs, activity))
+        (ROOT / 'HISTORY.md').write_text(render_history(prs))
         return
     token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
     if not token:

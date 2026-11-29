@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="208" viewBox="0 0 440 208" role="img" aria-labelledby="title desc">
+<title id="title">GitHub contribution calendar</title><desc id="desc">Each bar adds up the daily counts shown in GitHub for one calendar week.</desc>
+<style>
+:root{--bg:#f2f7fa;--panel:#e6eff4;--ink:#102238;--muted:#435b71;--accent:#086b57;--line:#b9cbd7}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1421;--panel:#101f2e;--ink:#edf4fc;--muted:#a4b6cb;--accent:#79ffe1;--line:#304657}}
+text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;font-variant-numeric:tabular-nums}
+.code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+
+</style>
+<rect width="440" height="208" rx="12" fill="var(--bg)"/>
+<text x="24" y="40" fill="var(--ink)" font-size="23" font-weight="600" text-anchor="start">Activity by week</text>
+<text x="416" y="40" fill="var(--muted)" font-size="19" font-weight="400" text-anchor="end">Past year</text>
+<path d="M24 139.0 H416" stroke="var(--line)" opacity=".65"/>
+<path d="M24 116.0 H416" stroke="var(--line)" opacity=".65"/>
+<path d="M24 93.0 H416" stroke="var(--line)" opacity=".65"/>
+<path d="M24 70 H416" stroke="var(--line)" opacity=".65"/>
+<text x="27.69811320754717" y="188" fill="var(--muted)" font-size="21" font-weight="400" text-anchor="start">Nov</text>
+<rect x="47.19" y="155.91" width="5.40" height="6.09" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="54.58" y="159.23" width="5.40" height="2.77" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="61.98" y="158.68" width="5.40" height="3.32" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="69.38" y="159.01" width="5.40" height="2.99" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="76.77" y="160.89" width="5.40" height="1.11" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="84.17" y="159.45" width="5.40" height="2.55" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="91.57" y="157.96" width="5.40" height="4.04" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="98.96" y="158.46" width="5.40" height="3.54" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="106.36" y="156.13" width="5.40" height="5.87" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="113.75" y="157.46" width="5.40" height="4.54" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="121.15" y="158.29" width="5.40" height="3.71" rx="1" fill="var(--muted)" opacity="0.66"/>
+<text x="123.84905660377359" y="188" fill="var(--muted)" font-size="21" font-weight="400" text-anchor="start">Feb</text>
+<rect x="128.55" y="159.84" width="5.40" height="2.16" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="135.94" y="160.67" width="5.40" height="1.33" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="143.34" y="158.79" width="5.40" height="3.21" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="150.74" y="160.89" width="5.40" height="1.11" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="158.13" y="160.28" width="5.40" height="1.72" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="165.53" y="159.45" width="5.40" height="2.55" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="172.92" y="161.00" width="5.40" height="1.00" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="180.32" y="161.00" width="5.40" height="1.00" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="187.72" y="161.00" width="5.40" height="1.00" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="195.11" y="161.00" width="5.40" height="1.00" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="202.51" y="160.73" width="5.40" height="1.27" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="209.91" y="144.84" width="5.40" height="17.16" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="217.30" y="129.34" width="5.40" height="32.66" rx="1" fill="var(--muted)" opacity="0.66"/>
+<text x="220.0" y="188" fill="var(--muted)" font-size="21" font-weight="400" text-anchor="start">May</text>
+<rect x="224.70" y="148.88" width="5.40" height="13.12" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="232.09" y="152.70" width="5.40" height="9.30" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="239.49" y="156.69" width="5.40" height="5.31" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="246.89" y="155.41" width="5.40" height="6.59" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="254.28" y="159.18" width="5.40" height="2.82" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="261.68" y="149.88" width="5.40" height="12.12" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="269.08" y="160.56" width="5.40" height="1.44" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="276.47" y="160.34" width="5.40" height="1.66" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="283.87" y="157.18" width="5.40" height="4.82" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="291.26" y="158.84" width="5.40" height="3.16" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="298.66" y="157.46" width="5.40" height="4.54" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="306.06" y="147.66" width="5.40" height="14.34" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="313.45" y="135.98" width="5.40" height="26.02" rx="1" fill="var(--muted)" opacity="0.66"/>
+<text x="316.1509433962264" y="188" fill="var(--muted)" font-size="21" font-weight="400" text-anchor="start">Aug</text>
+<rect x="320.85" y="131.22" width="5.40" height="30.78" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="328.25" y="148.88" width="5.40" height="13.12" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="335.64" y="155.97" width="5.40" height="6.03" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="343.04" y="148.55" width="5.40" height="13.45" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="350.43" y="143.73" width="5.40" height="18.27" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="357.83" y="113.01" width="5.40" height="48.99" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="365.23" y="117.16" width="5.40" height="44.84" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="372.62" y="70.00" width="5.40" height="92.00" rx="1" fill="var(--accent)" opacity="1"/>
+<rect x="380.02" y="112.62" width="5.40" height="49.38" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="387.42" y="121.15" width="5.40" height="40.85" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="394.81" y="155.08" width="5.40" height="6.92" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="402.21" y="141.63" width="5.40" height="20.37" rx="1" fill="var(--muted)" opacity="0.66"/>
+<rect x="409.60" y="152.65" width="5.40" height="9.35" rx="1" fill="var(--muted)" opacity="0.66"/>
+<path d="M24 163 H416" stroke="var(--line)"/></svg>
