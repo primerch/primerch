@@ -1,5 +1,6 @@
 """Verify complete assets, anonymous-only activity, and private-inclusive totals."""
 
+import hashlib
 import json
 from pathlib import Path
 from xml.etree import ElementTree as ET
@@ -16,7 +17,8 @@ for pr in prs:
         raise SystemExit('Private or owned PR records must not be published in the upstream dataset')
 
 files = [ROOT / f'assets/extended/{name}-{theme}.svg' for theme in ('dark', 'light') for name in ('stats', 'languages')]
-files += [ROOT / f'assets/brand/{name}{size}.svg' for name in ('hero', 'activity') for size in ('', '-mobile')]
+files += [ROOT / f'assets/brand/{name}{size}.svg' for name in ('hero', 'hero-static', 'activity') for size in ('', '-mobile')]
+readme = (ROOT / 'README.md').read_text()
 for path in files:
     root = ET.parse(path).getroot()
     if root.tag != SVG + 'svg':
@@ -26,6 +28,17 @@ for path in files:
         raise SystemExit(f'Error card rejected: {path}')
     if any(element.tag in (SVG + 'script', SVG + 'foreignObject') for element in root.iter()):
         raise SystemExit(f'Unexpected active content in {path}')
+    if path.name.startswith('hero'):
+        expected_motion = not path.name.startswith('hero-static')
+        if ('animation:show-week' in content) != expected_motion:
+            raise SystemExit(f'Hero SVG has incorrect animation rules: {path}')
+        bars = root.findall(f'.//{SVG}rect[@data-date]')
+        plotted = [[bar.attrib['data-date'], int(bar.attrib['data-count'])] for bar in bars]
+        if plotted != sorted(activity['days']):
+            raise SystemExit(f'Hero calendar does not match the contribution snapshot: {path}')
+        digest = hashlib.sha256(path.read_bytes()).hexdigest()[:12]
+        if f'/assets/brand/{path.name}?v={digest}"' not in readme:
+            raise SystemExit(f'README does not point to the current hero SVG: {path}')
     if path.name.startswith('stats-'):
         labels = [''.join(item.itertext()).strip() for item in root.iter(SVG + 'text')]
         if 'Total Contributions:' not in labels or 'Public merged PRs:' not in labels:
@@ -35,7 +48,6 @@ for path in files:
         if total < activity['lastYearContributions'] or total < activity['anonymousPrivateLastYear']:
             raise SystemExit('Stats card does not cover the verified private-inclusive activity totals')
 
-readme = (ROOT / 'README.md').read_text()
 if 'github-profile-summary-cards' in readme or 'github-readme-stats.vercel.app' in readme:
     raise SystemExit('A retired statistics service is still referenced')
 print(f"Verified {len(files)} SVGs and anonymous-only activity: {activity['anonymousPrivateLastYear']:,} private contributions included")

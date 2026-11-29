@@ -1,5 +1,6 @@
 import tempfile
 import unittest
+from math import log1p
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
@@ -51,6 +52,23 @@ class AnonymousActivityTests(unittest.TestCase):
         self.assertNotIn('private-customer-project', output)
         self.assertNotIn('github-profile-summary-cards', output)
 
+    def test_hero_plots_real_days_in_order_at_both_widths(self):
+        data = activity()
+        data['days'] = [['2026-01-15', 100], ['2026-01-01', 0], ['2026-01-08', 10]]
+        with tempfile.TemporaryDirectory() as directory:
+            target = Path(directory)
+            build_visuals([pr()], data, target)
+            for filename in ('hero.svg', 'hero-mobile.svg', 'hero-static.svg', 'hero-static-mobile.svg'):
+                root = ET.parse(target / filename).getroot()
+                bars = root.findall('.//{http://www.w3.org/2000/svg}rect[@data-date]')
+                dates_and_counts = [[bar.attrib['data-date'], int(bar.attrib['data-count'])] for bar in bars]
+                self.assertEqual(dates_and_counts, sorted(data['days']))
+                zero, ten, peak = (float(bar.attrib['height']) for bar in bars)
+                self.assertEqual(zero, 1)
+                self.assertAlmostEqual(ten / peak, log1p(10) / log1p(100), places=3)
+        self.assertIn('I build SaaS, iOS apps, and tools.', render([pr()], data))
+        self.assertIn('from 2026-01-01 through 2026-01-15, with 2 active days', render([pr()], data))
+
     def test_responsive_artwork_handles_empty_single_and_large_counts(self):
         states = [activity(), activity(), activity()]
         for key in ('lifetimeContributions', 'lastYearContributions', 'anonymousPrivateLastYear'):
@@ -69,7 +87,7 @@ class AnonymousActivityTests(unittest.TestCase):
                 build_visuals([] if data['lifetimeContributions'] == 0 else [pr()], data, target)
                 self.assertEqual(
                     {path.name for path in target.glob('*.svg')},
-                    {'hero.svg', 'hero-mobile.svg', 'activity.svg', 'activity-mobile.svg'},
+                    {'hero.svg', 'hero-mobile.svg', 'hero-static.svg', 'hero-static-mobile.svg', 'activity.svg', 'activity-mobile.svg'},
                 )
                 for path in target.glob('*.svg'):
                     root = ET.parse(path).getroot()

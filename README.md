@@ -1,6 +1,8 @@
 <picture>
-  <source media="(max-width: 620px), (min-width: 768px) and (max-width: 919px)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/hero-mobile.svg?v=06da6c7f1590">
-  <img alt="Reacher. I build SaaS, iOS apps, and tools. Open-source fixes for Convex, OOXML, and emf-converter. The drawing shows a browser window, a phone, and a terminal." src="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/hero.svg?v=43a307cd0b9f" width="100%">
+  <source media="(max-width: 620px) and (prefers-reduced-motion: reduce), (min-width: 768px) and (max-width: 919px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/hero-static-mobile.svg?v=0f407c5de5e8">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/hero-static.svg?v=e76202c20990">
+  <source media="(max-width: 620px), (min-width: 768px) and (max-width: 919px)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/hero-mobile.svg?v=6119106be782">
+  <img alt="Reacher. I build SaaS, iOS apps, and tools. Open-source fixes for Convex, OOXML, and emf-converter. GitHub contribution calendar from 2025-11-30 through 2026-11-29, with 318 active days. Each bar represents one day. Bar heights use a logarithmic scale." src="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/hero.svg?v=8baa0157e66f" width="100%">
 </picture>
 
 [Portfolio](https://reacherw.com/) · [Upstream history](https://github.com/primerch/primerch/blob/main/HISTORY.md)
@@ -51,7 +53,7 @@ Public source · [GESP Exam Assessment](https://github.com/primerch/gesp-exam-as
 </picture>
 
 - **Lifetime contributions** include the anonymized private activity shared on my GitHub profile.
-- **Past-year activity** uses GitHub's reported total. Each bar adds up the contribution calendar's visible daily counts for a week starting Monday. Boundary weeks can be partial.
+- **Past-year activity** uses GitHub's reported total. The banner plots one bar per visible calendar day on a logarithmic scale. The weekly chart groups those same daily counts by weeks starting Monday. Boundary weeks can be partial.
 - **Anonymous private contributions** are aggregate activity counts. No private repository names, commit messages, paths, or code are published.
 - **Public PRs** on the Stats Extended card cover all public repositories. The upstream section counts public repositories owned by others.
 - **Public language mix** measures source-code bytes in public repositories, excluding forks and this profile repository.

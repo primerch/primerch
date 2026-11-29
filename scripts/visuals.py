@@ -4,6 +4,7 @@ import json
 from collections import defaultdict
 from datetime import date, timedelta
 from html import escape
+from math import log1p
 from pathlib import Path
 
 from anonymous_activity import validate_activity
@@ -19,6 +20,18 @@ INK = 'var(--ink)'
 MUTED = 'var(--muted)'
 ACCENT = 'var(--accent)'
 LINE = 'var(--line)'
+HERO_INTRO = 'Reacher. I build SaaS, iOS apps, and tools. Open-source fixes for Convex, OOXML, and emf-converter.'
+HERO_MOTION = '''@media (prefers-reduced-motion:no-preference){
+.calendar-week{
+  transform-box:fill-box;
+  transform-origin:center bottom;
+  animation:show-week 600ms cubic-bezier(.23,1,.32,1) var(--delay) both;
+}
+@keyframes show-week{
+  from{opacity:.26;transform:scaleY(.9)}
+  to{opacity:1;transform:scaleY(1)}
+}
+}'''
 
 
 def svg(width, height, title, description, content, styles=''):
@@ -66,7 +79,7 @@ def workspace(x, y):
 <rect x="271" y="32" width="101" height="184" rx="15" fill="{BG}" stroke="{LINE}" stroke-width="1.5"/>
 <path d="M311 45 H332" stroke="{LINE}" stroke-width="4" stroke-linecap="round"/>
 <rect x="282" y="63" width="79" height="55" rx="7" fill="{PANEL}" stroke="{LINE}"/>
-<path class="signal" d="M292 94 H308 L316 79 L326 103 L334 94 H351" fill="none" stroke="{ACCENT}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M292 94 H308 L316 79 L326 103 L334 94 H351" fill="none" stroke="{ACCENT}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="282" y="130" width="79" height="26" rx="5" fill="{PANEL}"/>
 <rect x="282" y="163" width="79" height="26" rx="5" fill="{PANEL}"/>
 <path d="M291 143 H332 M291 176 H344" stroke="{MUTED}" stroke-width="3" opacity=".6" stroke-linecap="round"/>
@@ -82,8 +95,102 @@ def workspace(x, y):
 </g>'''
 
 
-def hero(marks, mobile=False):
-    width, height = (440, 512) if mobile else (900, 332)
+def hero_description(activity):
+    days = activity.get('days', [])
+    if not days:
+        return f'{HERO_INTRO} No contribution calendar available.'
+    first, last = min(days)[0], max(days)[0]
+    return (
+        f'{HERO_INTRO} GitHub contribution calendar from {first} through {last}, with {active_days(days)}. '
+        'Each bar represents one day. Bar heights use a logarithmic scale.'
+    )
+
+
+def active_days(days):
+    count = sum(contributions > 0 for _, contributions in days)
+    return f"{count} active {'day' if count == 1 else 'days'}"
+
+
+def daily_band(days, width, top, height, peak, first_day, mobile):
+    left, right = 20, width - 57
+    bottom = top + height
+    start, end = days[0][0], days[-1][0]
+    step = (right - left) / ((end - start).days + 1)
+    bar_width = min(step * .72, 4)
+    ceiling = max(peak, 10)
+    scale = height / log1p(ceiling)
+    label_size = 19 if mobile else 15
+    month_spacing = 64 if mobile else 58
+    parts = []
+
+    last_y = bottom + 24
+    for count in (0, 10, 100, 500):
+        y = bottom - log1p(count) * scale
+        if count > ceiling or last_y - y < label_size:
+            continue
+        parts.append(f'<path d="M{left} {y:.2f} H{right}" stroke="{LINE}"/>')
+        parts.append(text(width - 19, f'{y + 5:.2f}', count, label_size, MUTED, anchor='end'))
+        last_y = y
+
+    weeks = defaultdict(list)
+    last_label = -width
+    label_month = start.year * 12 + start.month
+    for index, (day, count) in enumerate(days):
+        position = left + (day - start).days * step
+        x = position + (step - bar_width) / 2
+        y = bottom - log1p(count) * scale
+        # A day with zero contributions leaves a one-pixel mark on the baseline.
+        bar_height = bottom - y if count else 1
+        color = ACCENT if count else LINE
+        opacity = 1 if not count or count == peak else .78
+        week = (day - first_day).days // 7
+        weeks[week].append(
+            f'<rect data-date="{day.isoformat()}" data-count="{count}" x="{x:.2f}" y="{y:.2f}" '
+            f'width="{bar_width:.2f}" height="{bar_height:.2f}" fill="{color}" opacity="{opacity}"/>'
+        )
+        month = day.year * 12 + day.month
+        month_tick = day.day == 1 and month - label_month >= 2
+        has_room = position - last_label >= month_spacing and position < right - 34
+        if index == 0 or (month_tick and has_room):
+            label = day.strftime('%b ’%y' if index == 0 or day.month == 1 else '%b')
+            parts.append(text(f'{position:.2f}', bottom + 25, label, label_size, MUTED))
+            last_label = position
+            label_month = month
+
+    for week, bars in weeks.items():
+        delay = min(week * 22, 1188)
+        parts.append(f'<g class="calendar-week" style="--delay:{delay}ms">' + '\n'.join(bars) + '</g>')
+    return '\n'.join(parts)
+
+
+def contribution_timeline(days, x, y, width, mobile):
+    bands = []
+    if days:
+        # Keep individual days distinct at mobile width by wrapping once.
+        midpoint = (len(days) + 1) // 2
+        bands = [days[:midpoint], days[midpoint:]] if mobile and len(days) > 1 else [days]
+    plot_height = 70 if mobile else 105
+    band_stride = plot_height + 43
+    panel_height = 84 + len(bands) * band_stride if bands else 106
+    parts = [
+        f'<g transform="translate({x} {y})">',
+        f'<rect width="{width}" height="{panel_height}" rx="8" fill="{PANEL}" stroke="{LINE}"/>',
+        text(20, 33, 'Past year on GitHub', 23 if mobile else 25, INK, 600),
+    ]
+    if days:
+        parts.append(text(width - 19, 33, active_days(days), 19, ACCENT, 600, 'end'))
+        parts.append(text(20, 59, 'One bar per day · log scale', 19, MUTED))
+        peak = max(count for _, count in days)
+        for index, band in enumerate(bands):
+            parts.append(daily_band(band, width, 80 + index * band_stride, plot_height, peak, days[0][0], mobile))
+    else:
+        parts.append(text(20, 70, 'No contribution calendar available', 19, MUTED))
+    parts.append('</g>')
+    return '\n'.join(parts), panel_height
+
+
+def hero(marks, activity, mobile=False, animated=True):
+    width = 440 if mobile else 900
     x = 24 if mobile else 38
     title_y = 117 if mobile else 162
     parts = [
@@ -92,13 +199,16 @@ def hero(marks, mobile=False):
         text(x, title_y + 44, 'and tools.', 39, INK, 500),
         text(x, title_y + 83, 'Open-source fixes for Convex,', 21, MUTED),
         text(x, title_y + 111, 'OOXML, and emf-converter.', 21, MUTED),
-        workspace(22 if mobile else 468, 238 if mobile else 38),
     ]
-    styles = '''@media (prefers-reduced-motion:no-preference){
-.signal{animation:signal 1.3s ease-out 1}
-@keyframes signal{0%,20%{opacity:.3}100%{opacity:1}}
-}'''
-    return svg(width, height, 'Reacher', 'I build SaaS, iOS apps, and tools. Open-source fixes for Convex, OOXML, and emf-converter. The drawing shows a browser window, a phone, and a terminal.', '\n'.join(parts), styles)
+    if not mobile:
+        parts.append(workspace(468, 38))
+    inset = 22 if mobile else 38
+    chart_y = 251 if mobile else 322
+    days = sorted((date.fromisoformat(day), count) for day, count in activity['days'])
+    chart, chart_height = contribution_timeline(days, inset, chart_y, width - 2 * inset, mobile)
+    parts.append(chart)
+    styles = HERO_MOTION if animated else ''
+    return svg(width, chart_y + chart_height + inset, 'Reacher', hero_description(activity), '\n'.join(parts), styles)
 
 
 def activity_chart(activity, mobile=False):
@@ -142,7 +252,8 @@ def build_visuals(prs, activity, destination=ROOT / 'assets/brand'):
     destination.mkdir(parents=True, exist_ok=True)
     for mobile in (False, True):
         suffix = '-mobile' if mobile else ''
-        (destination / f'hero{suffix}.svg').write_text(hero(marks, mobile))
+        (destination / f'hero{suffix}.svg').write_text(hero(marks, activity, mobile))
+        (destination / f'hero-static{suffix}.svg').write_text(hero(marks, activity, mobile, animated=False))
         (destination / f'activity{suffix}.svg').write_text(activity_chart(activity, mobile))
 
 

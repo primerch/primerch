@@ -11,6 +11,8 @@ from urllib.parse import quote
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
+from visuals import build_visuals, hero_description
+
 ROOT = Path(__file__).resolve().parents[1]
 LOGIN = "primerch"
 QUERY = """
@@ -141,8 +143,17 @@ def artwork(name, alt, width="100%", category='brand', responsive=True):
     if responsive:
         # Keep viewport selection in HTML and theme selection inside the SVG.
         # At 768px GitHub restores the sidebar and the README gets narrower.
+        narrow_queries = ('(max-width: 620px)', '(min-width: 768px) and (max-width: 919px)')
+        narrow = ', '.join(narrow_queries)
+        sources = ''
+        if name == 'hero':
+            # The enclosing browser preference is not shared with every SVG image document.
+            reduced = '(prefers-reduced-motion: reduce)'
+            narrow_reduced = ', '.join(f'{query} and {reduced}' for query in narrow_queries)
+            sources = f'  <source media="{narrow_reduced}" srcset="{asset("-static-mobile")}">\n'
+            sources += f'  <source media="{reduced}" srcset="{asset("-static")}">\n'
         return f'''<picture>
-  <source media="(max-width: 620px), (min-width: 768px) and (max-width: 919px)" srcset="{asset('-mobile')}">
+{sources}  <source media="{narrow}" srcset="{asset('-mobile')}">
   <img alt="{alt}" src="{asset()}" width="{width}">
 </picture>'''
     return f'''<picture>
@@ -173,7 +184,7 @@ def render(prs, activity=None):
         accepted.insert(0, coauthored)
     accepted_text = '\n'.join(accepted) or 'No accepted upstream changes yet.'
     history = f'https://github.com/{LOGIN}/{LOGIN}/blob/main/HISTORY.md'
-    return f"""{artwork('hero', 'Reacher. I build SaaS, iOS apps, and tools. Open-source fixes for Convex, OOXML, and emf-converter. The drawing shows a browser window, a phone, and a terminal.')}
+    return f"""{artwork('hero', hero_description(activity))}
 
 [Portfolio](https://reacherw.com/) · [Upstream history]({history})
 
@@ -209,7 +220,7 @@ Public source · [GESP Exam Assessment](https://github.com/{LOGIN}/gesp-exam-ass
 {artwork('languages', 'GitHub Stats Extended language distribution by public source-code bytes', '400', 'extended', False)}
 
 - **Lifetime contributions** include the anonymized private activity shared on my GitHub profile.
-- **Past-year activity** uses GitHub's reported total. Each bar adds up the contribution calendar's visible daily counts for a week starting Monday. Boundary weeks can be partial.
+- **Past-year activity** uses GitHub's reported total. The banner plots one bar per visible calendar day on a logarithmic scale. The weekly chart groups those same daily counts by weeks starting Monday. Boundary weeks can be partial.
 - **Anonymous private contributions** are aggregate activity counts. No private repository names, commit messages, paths, or code are published.
 - **Public PRs** on the Stats Extended card cover all public repositories. The upstream section counts public repositories owned by others.
 - **Public language mix** measures source-code bytes in public repositories, excluding forks and this profile repository.
@@ -255,7 +266,6 @@ def main():
     if '--render-only' in sys.argv:
         prs = json.loads((ROOT / 'data/contributions.json').read_text())
         activity = json.loads((ROOT / 'data/activity.json').read_text())
-        from visuals import build_visuals
         build_visuals(prs, activity)
         (ROOT / 'README.md').write_text(render(prs, activity))
         (ROOT / 'HISTORY.md').write_text(render_history(prs))
@@ -271,7 +281,6 @@ def main():
     (ROOT / "data/contributions.json").write_text(data)
     (ROOT / "HISTORY.md").write_text(history)
     if (ROOT / 'data/activity.json').exists() and (ROOT / 'assets/extended/stats-dark.svg').exists():
-        from visuals import build_visuals
         activity = json.loads((ROOT / 'data/activity.json').read_text())
         build_visuals(prs, activity)
         (ROOT / 'README.md').write_text(render(prs, activity))
