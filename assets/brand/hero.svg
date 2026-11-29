@@ -438,5 +438,5 @@ text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;font-varia
 <rect data-date="2026-11-26" data-count="9" x="759.10" y="146.65" width="1.47" height="38.35" fill="var(--accent)" opacity="0.78"/>
 <rect data-date="2026-11-27" data-count="33" x="761.15" y="126.27" width="1.47" height="58.73" fill="var(--accent)" opacity="0.78"/>
 <rect data-date="2026-11-28" data-count="35" x="763.19" y="125.32" width="1.47" height="59.68" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:1144ms"><rect data-date="2026-11-29" data-count="2" x="765.24" y="166.70" width="1.47" height="18.30" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:1144ms"><rect data-date="2026-11-29" data-count="3" x="765.24" y="161.91" width="1.47" height="23.09" fill="var(--accent)" opacity="0.78"/></g>
 </g></svg>
