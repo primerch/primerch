@@ -1,5 +1,59 @@
 [
   {
+    "number": 5213,
+    "title": "Add support for the Rex terminal",
+    "url": "https://github.com/steipete/CodexBar/pull/5213",
+    "state": "OPEN",
+    "mergedAt": null,
+    "createdAt": "2026-11-29T06:18:49Z",
+    "updatedAt": "2026-11-29T06:40:12Z",
+    "additions": 63,
+    "deletions": 22,
+    "repository": {
+      "nameWithOwner": "steipete/CodexBar",
+      "isPrivate": false,
+      "owner": {
+        "login": "steipete"
+      }
+    }
+  },
+  {
+    "number": 5212,
+    "title": "Sort providers by next weekly reset",
+    "url": "https://github.com/steipete/CodexBar/pull/5212",
+    "state": "OPEN",
+    "mergedAt": null,
+    "createdAt": "2026-11-29T05:58:23Z",
+    "updatedAt": "2026-11-29T11:43:17Z",
+    "additions": 568,
+    "deletions": 120,
+    "repository": {
+      "nameWithOwner": "steipete/CodexBar",
+      "isPrivate": false,
+      "owner": {
+        "login": "steipete"
+      }
+    }
+  },
+  {
+    "number": 5211,
+    "title": "Add weekly reset sorting for Codex accounts",
+    "url": "https://github.com/steipete/CodexBar/pull/5211",
+    "state": "CLOSED",
+    "mergedAt": null,
+    "createdAt": "2026-11-29T04:49:10Z",
+    "updatedAt": "2026-11-29T05:15:45Z",
+    "additions": 268,
+    "deletions": 58,
+    "repository": {
+      "nameWithOwner": "steipete/CodexBar",
+      "isPrivate": false,
+      "owner": {
+        "login": "steipete"
+      }
+    }
+  },
+  {
     "number": 34,
     "title": "fix(build): preserve Node canvas bundler directives",
     "url": "https://github.com/ChristopherVR/emf-converter/pull/34",

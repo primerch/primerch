@@ -4,7 +4,7 @@
 
 Every public upstream PR, with the most recent merges first. This page refreshes automatically with the profile. A merged PR moves from the open list into the merged history on the next successful sync.
 
-14 pull requests across 9 repositories · 3 merged · 7 open · 4 closed
+17 pull requests across 10 repositories · 3 merged · 9 open · 5 closed
 
 ## Co-authored upstream commits
 
@@ -22,6 +22,8 @@ Every public upstream PR, with the most recent merges first. This page refreshes
 
 | Project / PR | Contribution |
 | --- | --- |
+| [steipete/CodexBar #5212](https://github.com/steipete/CodexBar/pull/5212) | Sort providers by next weekly reset |
+| [steipete/CodexBar #5213](https://github.com/steipete/CodexBar/pull/5213) | Add support for the Rex terminal |
 | [convex/better-auth #495](https://github.com/convex/better-auth/pull/495) | fix(adapter): allow creation and expiry range filters together |
 | [convex/convex-backend #673](https://github.com/convex/convex-backend/pull/673) | fix(cli): resolve hoisted external packages in workspaces |
 | [convex/better-auth #469](https://github.com/convex/better-auth/pull/469) | fix(adapter): paginate unique session tokens in creation order |
@@ -34,6 +36,7 @@ Every public upstream PR, with the most recent merges first. This page refreshes
 
 | Project / PR | Contribution |
 | --- | --- |
+| [steipete/CodexBar #5211](https://github.com/steipete/CodexBar/pull/5211) | Add weekly reset sorting for Codex accounts |
 | [ChristopherVR/emf-converter #34](https://github.com/ChristopherVR/emf-converter/pull/34) | Add a regression check for Node canvas bundler directives |
 | [opentypejs/opentype.js #882](https://github.com/opentypejs/opentype.js/pull/882) | fix: route ES module consumers to the ESM build |
 | [ChristopherVR/pptx-viewer #184](https://github.com/ChristopherVR/pptx-viewer/pull/184) | fix(animation): preserve authored PowerPoint playback and rendering |
