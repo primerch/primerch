@@ -12,7 +12,7 @@ Every public upstream PR, with the most recent merges first. This page refreshes
 
 ## Merged contributions
 
-| Project / PR | Contribution | Merged |
+| Project / PR | Contribution | Merged on (UTC+8) |
 | --- | --- | --- |
 | [convex/rag #120](https://github.com/convex/rag/pull/120) | Fix a type-only import for build compatibility | 2026-11-04 |
 | [ChristopherVR/ooxml #241](https://github.com/ChristopherVR/ooxml/pull/241) | Preserve fills and strokes after PPTX animations | 2026-11-03 |

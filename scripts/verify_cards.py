@@ -17,7 +17,7 @@ for pr in prs:
         raise SystemExit('Private or owned PR records must not be published in the upstream dataset')
 
 files = [ROOT / f'assets/extended/{name}-{theme}.svg' for theme in ('dark', 'light') for name in ('stats', 'languages')]
-files += [ROOT / f'assets/brand/{name}{size}.svg' for name in ('hero', 'hero-static', 'activity') for size in ('', '-mobile')]
+files += [ROOT / f'assets/brand/{name}{size}.svg' for name in ('hero', 'hero-static') for size in ('', '-mobile')]
 readme = (ROOT / 'README.md').read_text()
 for path in files:
     root = ET.parse(path).getroot()
@@ -36,6 +36,9 @@ for path in files:
         plotted = [[bar.attrib['data-date'], int(bar.attrib['data-count'])] for bar in bars]
         if plotted != sorted(activity['days']):
             raise SystemExit(f'Hero calendar does not match the contribution snapshot: {path}')
+        labels = [node.text for node in root.iter(SVG + 'text')]
+        if activity['days'] and f"{activity['lastYearContributions']:,}" not in labels:
+            raise SystemExit(f'Hero annual total does not match GitHub’s reported total: {path}')
         digest = hashlib.sha256(path.read_bytes()).hexdigest()[:12]
         if f'/assets/brand/{path.name}?v={digest}"' not in readme:
             raise SystemExit(f'README does not point to the current hero SVG: {path}')

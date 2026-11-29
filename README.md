@@ -1,22 +1,22 @@
 <picture>
-  <source media="(max-width: 620px) and (prefers-reduced-motion: reduce), (min-width: 768px) and (max-width: 919px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/hero-static-mobile.svg?v=cc47927a861a">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/hero-static.svg?v=b8b373c940be">
-  <source media="(max-width: 620px), (min-width: 768px) and (max-width: 919px)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/hero-mobile.svg?v=66642d10fc98">
-  <img alt="Reacher. I build SaaS, iOS apps, and tools. Open-source fixes for Convex, OOXML, and emf-converter. GitHub contribution calendar from 2025-11-30 through 2026-11-29, with 318 active days. Each bar represents one day. Bar heights use a logarithmic scale." src="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/hero.svg?v=c5b87242b2b9" width="100%">
+  <source media="(max-width: 620px) and (prefers-reduced-motion: reduce), (min-width: 768px) and (max-width: 919px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/hero-static-mobile.svg?v=12fae758a2af">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/hero-static.svg?v=4741fd72f4a1">
+  <source media="(max-width: 620px), (min-width: 768px) and (max-width: 919px)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/hero-mobile.svg?v=8f21e1b45341">
+  <img alt="Reacher. I build SaaS, iOS apps, and tools. Open-source fixes for Convex, OOXML, and emf-converter. GitHub reports 10,951 contributions in the past year. The calendar covers 2025-11-30 through 2026-11-29, with 318 active days. Each bar represents one day. Bar heights use a logarithmic scale." src="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/hero.svg?v=8d77782a57fa" width="100%">
 </picture>
 
 [Portfolio](https://reacherw.com/) · [Upstream history](https://github.com/primerch/primerch/blob/main/HISTORY.md)
 
-**10,951 GitHub contributions in the past year**, including anonymous private activity.
-
 ## Selected projects
 
-- **[Blink Approval](https://www.blinkapproval.com/)** — Share drafts with clients, collect feedback, and approve revisions.
-- **[SupaSchool](https://supaschool.org/)** — Assign coding problems, judge submissions, and review homework. [Classroom walkthrough](https://reacherw.com/?project=supaschool)
-- **[Imminfo](https://imminfo.com.au/)** — An immigration information website with multilingual assessment forms.
+- **[SupaSchool](https://supaschool.org/)** — A multi-campus platform for coding lessons, online judging, and homework review. [Classroom walkthrough](https://reacherw.com/?project=supaschool)
+- **[Blink Approval](https://www.blinkapproval.com/)** — Collect client feedback on specific passages, compare draft versions, and track approvals.
+- **[Imminfo](https://imminfo.com.au/)** — A five-language immigration site with assessment forms and submission receipts.
 - **[BarPilot](https://reacherw.com/?project=barpilot)** — Practice written law exam answers and see which sentences earned marks.
-
-Public source · [GESP Exam Assessment](https://github.com/primerch/gesp-exam-assessment) · [Purrge Website](https://github.com/primerch/purrge-website)
+- **[CSP Algo](https://cspalgo.com/en)** — Step through 114 interactive algorithm lessons with diagrams and synchronized C++ code.
+- **[Reacher CSP Bootcamp](https://cspj.study/)** — A 58-lesson C++ course library with downloadable slides and offline classroom playback.
+- **[Five Dads Coding School](https://wugenaiba.com/)** — A school site that lets families compare courses and book trial classes with the right campus.
+- **[GESP Exam Assessment](https://gesp.primerch.workers.dev/)** — Match exam questions to the C++ syllabus and open the supporting pages. [Source](https://github.com/primerch/gesp-exam-assessment)
 
 ## Upstream contributions
 
@@ -31,12 +31,9 @@ Public source · [GESP Exam Assessment](https://github.com/primerch/gesp-exam-as
 
 ## GitHub activity
 
-<picture>
-  <source media="(max-width: 620px), (min-width: 768px) and (max-width: 919px)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/activity-mobile.svg?v=a7b238ac61cf">
-  <img alt="Weekly GitHub activity. Each bar adds up the daily counts shown on the GitHub contribution calendar." src="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/activity.svg?v=d08b67f1d025" width="100%">
-</picture>
+**10,951 GitHub contributions in the past year** across **318 active days**. The past-year total includes **10,836 anonymous private contributions**.
 
-**14,553 lifetime contributions.** The past-year total includes **10,836 anonymous private contributions**.
+**14,553 lifetime contributions.**
 
 <details>
 <summary>Language breakdown and counting method</summary>
@@ -53,7 +50,7 @@ Public source · [GESP Exam Assessment](https://github.com/primerch/gesp-exam-as
 </picture>
 
 - **Lifetime contributions** include the anonymized private activity shared on my GitHub profile.
-- **Past-year activity** uses GitHub's reported total. The banner plots one bar per visible calendar day on a logarithmic scale. The weekly chart groups those same daily counts by weeks starting Monday. Boundary weeks can be partial.
+- **Past-year activity** uses GitHub's reported total, which includes qualifying commits, pull requests, issues, and other activity. The banner plots one bar per visible calendar day on a logarithmic scale.
 - **Anonymous private contributions** are aggregate activity counts. No private repository names, commit messages, paths, or code are published.
 - **Public PRs** on the Stats Extended card cover all public repositories. The upstream section counts public repositories owned by others.
 - **Public language mix** measures source-code bytes in public repositories, excluding forks and this profile repository.

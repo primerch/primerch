@@ -18,6 +18,15 @@ def pr(state="MERGED", private=False, owner="upstream", title="Example fix"):
 
 
 class ProfileTests(unittest.TestCase):
+    def test_profile_features_projects_and_one_activity_chart(self):
+        output = render([])
+        projects = output.split('## Selected projects\n', 1)[1].split('## Upstream contributions', 1)[0]
+        self.assertEqual(projects.count('\n- **['), 8)
+        for project in ('CSP Algo', 'Reacher CSP Bootcamp', 'Five Dads Coding School', 'GESP Exam Assessment'):
+            self.assertIn(f'[{project}]', projects)
+        self.assertNotIn('purrge', output.casefold())
+        self.assertNotIn('/assets/brand/activity', output)
+
     def test_private_and_owned_repositories_never_appear(self):
         values = [pr(), pr(private=True, owner="secret"), pr(owner="PRIMERCH")]
         self.assertEqual(len(public_external(values)), 1)
@@ -32,6 +41,7 @@ class ProfileTests(unittest.TestCase):
         self.assertIn("1 open", output)
         self.assertIn("+10 / −2 lines", output)
         self.assertIn("2026-11-04", output)  # Shanghai date crosses midnight.
+        self.assertIn("Merged on (UTC+8)", render_history([pr()]))
 
     def test_coauthored_upstream_commit_credits_closed_pr_without_counting_it_as_merged(self):
         proposal = pr("CLOSED", owner="ChristopherVR")

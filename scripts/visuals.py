@@ -2,7 +2,7 @@
 
 import json
 from collections import defaultdict
-from datetime import date, timedelta
+from datetime import date
 from html import escape
 from math import log1p
 from pathlib import Path
@@ -101,7 +101,8 @@ def hero_description(activity):
         return f'{HERO_INTRO} No contribution calendar available.'
     first, last = min(days)[0], max(days)[0]
     return (
-        f'{HERO_INTRO} GitHub contribution calendar from {first} through {last}, with {active_days(days)}. '
+        f'{HERO_INTRO} GitHub reports {activity["lastYearContributions"]:,} contributions in the past year. '
+        f'The calendar covers {first} through {last}, with {active_days(days)}. '
         'Each bar represents one day. Bar heights use a logarithmic scale.'
     )
 
@@ -163,7 +164,8 @@ def daily_band(days, width, top, height, peak, first_day, mobile):
     return '\n'.join(parts)
 
 
-def contribution_timeline(days, x, y, width, mobile):
+def contribution_timeline(activity, x, y, width, mobile):
+    days = sorted((date.fromisoformat(day), count) for day, count in activity['days'])
     bands = []
     if days:
         # Keep individual days distinct at mobile width by wrapping once.
@@ -178,7 +180,8 @@ def contribution_timeline(days, x, y, width, mobile):
         text(20, 33, 'Past year on GitHub', 23 if mobile else 25, INK, 600),
     ]
     if days:
-        parts.append(text(width - 19, 33, active_days(days), 19, ACCENT, 600, 'end'))
+        parts.append(text(width - 19, 34, f"{activity['lastYearContributions']:,}", 26, ACCENT, 600, 'end'))
+        parts.append(text(width - 19, 59, 'contributions', 19, MUTED, anchor='end'))
         parts.append(text(20, 59, 'One bar per day · log scale', 19, MUTED))
         peak = max(count for _, count in days)
         for index, band in enumerate(bands):
@@ -204,44 +207,10 @@ def hero(marks, activity, mobile=False, animated=True):
         parts.append(workspace(468, 38))
     inset = 22 if mobile else 38
     chart_y = 251 if mobile else 322
-    days = sorted((date.fromisoformat(day), count) for day, count in activity['days'])
-    chart, chart_height = contribution_timeline(days, inset, chart_y, width - 2 * inset, mobile)
+    chart, chart_height = contribution_timeline(activity, inset, chart_y, width - 2 * inset, mobile)
     parts.append(chart)
     styles = HERO_MOTION if animated else ''
     return svg(width, chart_y + chart_height + inset, 'Reacher', hero_description(activity), '\n'.join(parts), styles)
-
-
-def activity_chart(activity, mobile=False):
-    totals = defaultdict(int)
-    for iso_day, count in activity['days']:
-        day = date.fromisoformat(iso_day)
-        totals[day - timedelta(days=day.weekday())] += count
-    width, height = (440, 208) if mobile else (900, 222)
-    inset = 24 if mobile else 38
-    left, right, top, bottom = inset, width - inset, 70, height - 46
-    peak = max(totals.values(), default=0)
-    parts = [text(left, 40, 'Activity by week', 23, INK, 600), text(right, 40, 'Past year', 19, MUTED, anchor='end')]
-    if totals:
-        first, last = min(totals), max(totals)
-        weeks = (last - first).days // 7 + 1
-        step = (right - left) / weeks
-        for fraction in (.25, .5, .75, 1):
-            y = bottom - (bottom - top) * fraction
-            parts.append(f'<path d="M{left} {y} H{right}" stroke="{LINE}" opacity=".65"/>')
-        bar_width = max(step - (2 if mobile else 3), 0.5)
-        for index in range(weeks):
-            week = first + timedelta(weeks=index)
-            value = totals.get(week, 0)
-            x = left + (index + .5) * step
-            if value:
-                bar_height = max((bottom - top) * value / peak, 1)
-                parts.append(f'<rect x="{x-bar_width/2:.2f}" y="{bottom-bar_height:.2f}" width="{bar_width:.2f}" height="{bar_height:.2f}" rx="1" fill="{ACCENT if value == peak else MUTED}" opacity="{1 if value == peak else .66}"/>')
-            if index % (13 if mobile else 9) == 0 and index < weeks - 3:
-                parts.append(text(x, bottom + 26, week.strftime('%b'), 21 if mobile else 18, MUTED))
-        parts.append(f'<path d="M{left} {bottom+1} H{right}" stroke="{LINE}"/>')
-    else:
-        parts.append(text(left, 104, 'No activity to display', 19, MUTED))
-    return svg(width, height, 'GitHub contribution calendar', 'Each bar adds up the daily counts shown in GitHub for one calendar week.', '\n'.join(parts))
 
 
 def build_visuals(prs, activity, destination=ROOT / 'assets/brand'):
@@ -254,7 +223,6 @@ def build_visuals(prs, activity, destination=ROOT / 'assets/brand'):
         suffix = '-mobile' if mobile else ''
         (destination / f'hero{suffix}.svg').write_text(hero(marks, activity, mobile))
         (destination / f'hero-static{suffix}.svg').write_text(hero(marks, activity, mobile, animated=False))
-        (destination / f'activity{suffix}.svg').write_text(activity_chart(activity, mobile))
 
 
 if __name__ == '__main__':

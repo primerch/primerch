@@ -11,7 +11,7 @@ from urllib.parse import quote
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
-from visuals import build_visuals, hero_description
+from visuals import active_days, build_visuals, hero_description
 
 ROOT = Path(__file__).resolve().parents[1]
 LOGIN = "primerch"
@@ -103,7 +103,7 @@ def search(query):
 def rows(prs, merged=False, limit=10, full_names=False):
     if not prs:
         return "No pull requests here yet.\n"
-    headers = "| Project / PR | Contribution | Merged |\n| --- | --- | --- |\n" if merged else "| Project / PR | Contribution |\n| --- | --- |\n"
+    headers = "| Project / PR | Contribution | Merged on (UTC+8) |\n| --- | --- | --- |\n" if merged else "| Project / PR | Contribution |\n| --- | --- |\n"
     output = []
     for pr in prs[:limit] if limit else prs:
         name = pr["repository"]["nameWithOwner"]
@@ -188,16 +188,16 @@ def render(prs, activity=None):
 
 [Portfolio](https://reacherw.com/) · [Upstream history]({history})
 
-**{activity['lastYearContributions']:,} GitHub contributions in the past year**, including anonymous private activity.
-
 ## Selected projects
 
-- **[Blink Approval](https://www.blinkapproval.com/)** — Share drafts with clients, collect feedback, and approve revisions.
-- **[SupaSchool](https://supaschool.org/)** — Assign coding problems, judge submissions, and review homework. [Classroom walkthrough](https://reacherw.com/?project=supaschool)
-- **[Imminfo](https://imminfo.com.au/)** — An immigration information website with multilingual assessment forms.
+- **[SupaSchool](https://supaschool.org/)** — A multi-campus platform for coding lessons, online judging, and homework review. [Classroom walkthrough](https://reacherw.com/?project=supaschool)
+- **[Blink Approval](https://www.blinkapproval.com/)** — Collect client feedback on specific passages, compare draft versions, and track approvals.
+- **[Imminfo](https://imminfo.com.au/)** — A five-language immigration site with assessment forms and submission receipts.
 - **[BarPilot](https://reacherw.com/?project=barpilot)** — Practice written law exam answers and see which sentences earned marks.
-
-Public source · [GESP Exam Assessment](https://github.com/{LOGIN}/gesp-exam-assessment) · [Purrge Website](https://github.com/{LOGIN}/purrge-website)
+- **[CSP Algo](https://cspalgo.com/en)** — Step through 114 interactive algorithm lessons with diagrams and synchronized C++ code.
+- **[Reacher CSP Bootcamp](https://cspj.study/)** — A 58-lesson C++ course library with downloadable slides and offline classroom playback.
+- **[Five Dads Coding School](https://wugenaiba.com/)** — A school site that lets families compare courses and book trial classes with the right campus.
+- **[GESP Exam Assessment](https://gesp.primerch.workers.dev/)** — Match exam questions to the C++ syllabus and open the supporting pages. [Source](https://github.com/{LOGIN}/gesp-exam-assessment)
 
 ## Upstream contributions
 
@@ -209,9 +209,9 @@ Public source · [GESP Exam Assessment](https://github.com/{LOGIN}/gesp-exam-ass
 
 ## GitHub activity
 
-{artwork('activity', 'Weekly GitHub activity. Each bar adds up the daily counts shown on the GitHub contribution calendar.')}
+**{activity['lastYearContributions']:,} GitHub contributions in the past year** across **{active_days(activity.get('days', []))}**. The past-year total includes **{activity['anonymousPrivateLastYear']:,} anonymous private contributions**.
 
-**{activity['lifetimeContributions']:,} lifetime contributions.** The past-year total includes **{activity['anonymousPrivateLastYear']:,} anonymous private contributions**.
+**{activity['lifetimeContributions']:,} lifetime contributions.**
 
 <details>
 <summary>Language breakdown and counting method</summary>
@@ -220,7 +220,7 @@ Public source · [GESP Exam Assessment](https://github.com/{LOGIN}/gesp-exam-ass
 {artwork('languages', 'GitHub Stats Extended language distribution by public source-code bytes', '400', 'extended', False)}
 
 - **Lifetime contributions** include the anonymized private activity shared on my GitHub profile.
-- **Past-year activity** uses GitHub's reported total. The banner plots one bar per visible calendar day on a logarithmic scale. The weekly chart groups those same daily counts by weeks starting Monday. Boundary weeks can be partial.
+- **Past-year activity** uses GitHub's reported total, which includes qualifying commits, pull requests, issues, and other activity. The banner plots one bar per visible calendar day on a logarithmic scale.
 - **Anonymous private contributions** are aggregate activity counts. No private repository names, commit messages, paths, or code are published.
 - **Public PRs** on the Stats Extended card cover all public repositories. The upstream section counts public repositories owned by others.
 - **Public language mix** measures source-code bytes in public repositories, excluding forks and this profile repository.
