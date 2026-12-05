@@ -6,8 +6,8 @@
     "state": "OPEN",
     "mergedAt": null,
     "createdAt": "2026-11-29T06:18:49Z",
-    "updatedAt": "2026-11-29T06:40:12Z",
-    "additions": 63,
+    "updatedAt": "2026-12-05T00:05:10Z",
+    "additions": 86,
     "deletions": 22,
     "repository": {
       "nameWithOwner": "steipete/CodexBar",
@@ -24,9 +24,9 @@
     "state": "OPEN",
     "mergedAt": null,
     "createdAt": "2026-11-29T05:58:23Z",
-    "updatedAt": "2026-11-29T11:43:17Z",
-    "additions": 568,
-    "deletions": 120,
+    "updatedAt": "2026-12-05T00:46:05Z",
+    "additions": 585,
+    "deletions": 136,
     "repository": {
       "nameWithOwner": "steipete/CodexBar",
       "isPrivate": false,
