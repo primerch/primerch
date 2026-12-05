@@ -4,7 +4,7 @@
 
 Every public upstream PR, with the most recent merges first. This page refreshes automatically with the profile. A merged PR moves from the open list into the merged history on the next successful sync.
 
-17 pull requests across 10 repositories · 3 merged · 9 open · 5 closed
+18 pull requests across 10 repositories · 3 merged · 10 open · 5 closed
 
 ## Co-authored upstream commits
 
@@ -22,6 +22,7 @@ Every public upstream PR, with the most recent merges first. This page refreshes
 
 | Project / PR | Contribution |
 | --- | --- |
+| [steipete/CodexBar #5298](https://github.com/steipete/CodexBar/pull/5298) | Read Antigravity quota from the official CLI status line |
 | [steipete/CodexBar #5212](https://github.com/steipete/CodexBar/pull/5212) | Sort providers by next weekly reset |
 | [steipete/CodexBar #5213](https://github.com/steipete/CodexBar/pull/5213) | Add support for the Rex terminal |
 | [convex/better-auth #495](https://github.com/convex/better-auth/pull/495) | fix(adapter): allow creation and expiry range filters together |

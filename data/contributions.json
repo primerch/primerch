@@ -1,5 +1,23 @@
 [
   {
+    "number": 5298,
+    "title": "Read Antigravity quota from the official CLI status line",
+    "url": "https://github.com/steipete/CodexBar/pull/5298",
+    "state": "OPEN",
+    "mergedAt": null,
+    "createdAt": "2026-12-05T17:19:23Z",
+    "updatedAt": "2026-12-05T18:16:03Z",
+    "additions": 583,
+    "deletions": 110,
+    "repository": {
+      "nameWithOwner": "steipete/CodexBar",
+      "isPrivate": false,
+      "owner": {
+        "login": "steipete"
+      }
+    }
+  },
+  {
     "number": 5213,
     "title": "Add support for the Rex terminal",
     "url": "https://github.com/steipete/CodexBar/pull/5213",
