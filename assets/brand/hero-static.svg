@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="592" viewBox="0 0 900 592" role="img" aria-labelledby="title desc">
-<title id="title">Reacher</title><desc id="desc">Reacher. I build SaaS, iOS apps, and tools. Open-source fixes for Convex, OOXML, and emf-converter. GitHub reports 11,219 contributions in the past year. The calendar covers 2025-12-07 through 2026-12-08, with 326 active days. Each bar represents one day. Bar heights use a logarithmic scale.</desc>
+<title id="title">Reacher</title><desc id="desc">Reacher. I build SaaS, iOS apps, and tools. Open-source fixes for Convex, OOXML, and emf-converter. GitHub reports 11,219 contributions in the past year. The calendar covers 2025-12-07 through 2026-12-09, with 326 active days. Each bar represents one day. Bar heights use a logarithmic scale.</desc>
 <style>
 :root{--bg:#f2f7fa;--panel:#e6eff4;--ink:#102238;--muted:#435b71;--accent:#086b57;--line:#b9cbd7}
 @media (prefers-color-scheme:dark){:root{--bg:#0b1421;--panel:#101f2e;--ink:#edf4fc;--muted:#a4b6cb;--accent:#79ffe1;--line:#304657}}
@@ -59,376 +59,377 @@ text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;font-varia
 <path d="M20 81.46 H767" stroke="var(--line)"/>
 <text x="805" y="86.46" fill="var(--muted)" font-size="15" font-weight="400" text-anchor="end">500</text>
 <text x="20.00" y="210" fill="var(--muted)" font-size="15" font-weight="400" text-anchor="start">Dec ’25</text>
-<text x="133.98" y="210" fill="var(--muted)" font-size="15" font-weight="400" text-anchor="start">Feb</text>
-<text x="254.07" y="210" fill="var(--muted)" font-size="15" font-weight="400" text-anchor="start">Apr</text>
-<text x="378.23" y="210" fill="var(--muted)" font-size="15" font-weight="400" text-anchor="start">Jun</text>
-<text x="502.40" y="210" fill="var(--muted)" font-size="15" font-weight="400" text-anchor="start">Aug</text>
-<text x="626.56" y="210" fill="var(--muted)" font-size="15" font-weight="400" text-anchor="start">Oct</text>
-<g class="calendar-week" style="--delay:0ms"><rect data-date="2025-12-07" data-count="0" x="20.28" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2025-12-08" data-count="0" x="22.32" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2025-12-09" data-count="0" x="24.36" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2025-12-10" data-count="0" x="26.39" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2025-12-11" data-count="0" x="28.43" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2025-12-12" data-count="0" x="30.46" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2025-12-13" data-count="0" x="32.50" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/></g>
-<g class="calendar-week" style="--delay:22ms"><rect data-date="2025-12-14" data-count="0" x="34.53" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2025-12-15" data-count="12" x="36.57" y="142.28" width="1.47" height="42.72" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2025-12-16" data-count="27" x="38.60" y="129.50" width="1.47" height="55.50" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2025-12-17" data-count="24" x="40.64" y="131.39" width="1.47" height="53.61" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2025-12-18" data-count="20" x="42.67" y="134.29" width="1.47" height="50.71" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2025-12-19" data-count="20" x="44.71" y="134.29" width="1.47" height="50.71" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2025-12-20" data-count="2" x="46.75" y="166.70" width="1.47" height="18.30" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:44ms"><rect data-date="2025-12-21" data-count="5" x="48.78" y="155.16" width="1.47" height="29.84" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2025-12-22" data-count="7" x="50.82" y="150.37" width="1.47" height="34.63" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2025-12-23" data-count="1" x="52.85" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2025-12-24" data-count="13" x="54.89" y="141.05" width="1.47" height="43.95" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2025-12-25" data-count="9" x="56.92" y="146.65" width="1.47" height="38.35" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2025-12-26" data-count="1" x="58.96" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2025-12-27" data-count="7" x="60.99" y="150.37" width="1.47" height="34.63" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:66ms"><rect data-date="2025-12-28" data-count="12" x="63.03" y="142.28" width="1.47" height="42.72" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2025-12-29" data-count="17" x="65.06" y="136.86" width="1.47" height="48.14" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2025-12-30" data-count="21" x="67.10" y="133.52" width="1.47" height="51.48" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2025-12-31" data-count="0" x="69.14" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2026-01-01" data-count="6" x="71.17" y="152.59" width="1.47" height="32.41" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-01-02" data-count="13" x="73.21" y="141.05" width="1.47" height="43.95" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-01-03" data-count="3" x="75.24" y="161.91" width="1.47" height="23.09" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:88ms"><rect data-date="2026-01-04" data-count="0" x="77.28" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2026-01-05" data-count="1" x="79.31" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-01-06" data-count="6" x="81.35" y="152.59" width="1.47" height="32.41" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-01-07" data-count="6" x="83.38" y="152.59" width="1.47" height="32.41" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-01-08" data-count="12" x="85.42" y="142.28" width="1.47" height="42.72" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-01-09" data-count="10" x="87.45" y="145.06" width="1.47" height="39.94" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-01-10" data-count="7" x="89.49" y="150.37" width="1.47" height="34.63" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:110ms"><rect data-date="2026-01-11" data-count="12" x="91.52" y="142.28" width="1.47" height="42.72" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-01-12" data-count="16" x="93.56" y="137.81" width="1.47" height="47.19" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-01-13" data-count="2" x="95.60" y="166.70" width="1.47" height="18.30" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-01-14" data-count="0" x="97.63" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2026-01-15" data-count="1" x="99.67" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-01-16" data-count="0" x="101.70" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2026-01-17" data-count="0" x="103.74" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/></g>
-<g class="calendar-week" style="--delay:132ms"><rect data-date="2026-01-18" data-count="1" x="105.77" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-01-19" data-count="0" x="107.81" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2026-01-20" data-count="5" x="109.84" y="155.16" width="1.47" height="29.84" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-01-21" data-count="21" x="111.88" y="133.52" width="1.47" height="51.48" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-01-22" data-count="3" x="113.91" y="161.91" width="1.47" height="23.09" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-01-23" data-count="7" x="115.95" y="150.37" width="1.47" height="34.63" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-01-24" data-count="7" x="117.99" y="150.37" width="1.47" height="34.63" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:154ms"><rect data-date="2026-01-25" data-count="3" x="120.02" y="161.91" width="1.47" height="23.09" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-01-26" data-count="1" x="122.06" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-01-27" data-count="30" x="124.09" y="127.81" width="1.47" height="57.19" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-01-28" data-count="25" x="126.13" y="130.74" width="1.47" height="54.26" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-01-29" data-count="1" x="128.16" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-01-30" data-count="2" x="130.20" y="166.70" width="1.47" height="18.30" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-01-31" data-count="10" x="132.23" y="145.06" width="1.47" height="39.94" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:176ms"><rect data-date="2026-02-01" data-count="4" x="134.27" y="158.19" width="1.47" height="26.81" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-02-02" data-count="20" x="136.30" y="134.29" width="1.47" height="50.71" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-02-03" data-count="0" x="138.34" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2026-02-04" data-count="15" x="140.37" y="138.82" width="1.47" height="46.18" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-02-05" data-count="7" x="142.41" y="150.37" width="1.47" height="34.63" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-02-06" data-count="3" x="144.45" y="161.91" width="1.47" height="23.09" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-02-07" data-count="16" x="146.48" y="137.81" width="1.47" height="47.19" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:198ms"><rect data-date="2026-02-08" data-count="3" x="148.52" y="161.91" width="1.47" height="23.09" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-02-09" data-count="4" x="150.55" y="158.19" width="1.47" height="26.81" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-02-10" data-count="54" x="152.59" y="118.26" width="1.47" height="66.74" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-02-11" data-count="6" x="154.62" y="152.59" width="1.47" height="32.41" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-02-12" data-count="12" x="156.66" y="142.28" width="1.47" height="42.72" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-02-13" data-count="18" x="158.69" y="135.96" width="1.47" height="49.04" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-02-14" data-count="9" x="160.73" y="146.65" width="1.47" height="38.35" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:220ms"><rect data-date="2026-02-15" data-count="3" x="162.76" y="161.91" width="1.47" height="23.09" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-02-16" data-count="7" x="164.80" y="150.37" width="1.47" height="34.63" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-02-17" data-count="8" x="166.84" y="148.41" width="1.47" height="36.59" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-02-18" data-count="11" x="168.87" y="143.61" width="1.47" height="41.39" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-02-19" data-count="13" x="170.91" y="141.05" width="1.47" height="43.95" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-02-20" data-count="24" x="172.94" y="131.39" width="1.47" height="53.61" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-02-21" data-count="17" x="174.98" y="136.86" width="1.47" height="48.14" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:242ms"><rect data-date="2026-02-22" data-count="2" x="177.01" y="166.70" width="1.47" height="18.30" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-02-23" data-count="2" x="179.05" y="166.70" width="1.47" height="18.30" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-02-24" data-count="9" x="181.08" y="146.65" width="1.47" height="38.35" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-02-25" data-count="13" x="183.12" y="141.05" width="1.47" height="43.95" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-02-26" data-count="21" x="185.15" y="133.52" width="1.47" height="51.48" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-02-27" data-count="16" x="187.19" y="137.81" width="1.47" height="47.19" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-02-28" data-count="6" x="189.23" y="152.59" width="1.47" height="32.41" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:264ms"><rect data-date="2026-03-01" data-count="0" x="191.26" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2026-03-02" data-count="15" x="193.30" y="138.82" width="1.47" height="46.18" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-03-03" data-count="6" x="195.33" y="152.59" width="1.47" height="32.41" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-03-04" data-count="5" x="197.37" y="155.16" width="1.47" height="29.84" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-03-05" data-count="5" x="199.40" y="155.16" width="1.47" height="29.84" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-03-06" data-count="5" x="201.44" y="155.16" width="1.47" height="29.84" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-03-07" data-count="0" x="203.47" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/></g>
-<g class="calendar-week" style="--delay:286ms"><rect data-date="2026-03-08" data-count="3" x="205.51" y="161.91" width="1.47" height="23.09" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-03-09" data-count="4" x="207.54" y="158.19" width="1.47" height="26.81" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-03-10" data-count="1" x="209.58" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-03-11" data-count="0" x="211.61" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2026-03-12" data-count="3" x="213.65" y="161.91" width="1.47" height="23.09" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-03-13" data-count="3" x="215.69" y="161.91" width="1.47" height="23.09" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-03-14" data-count="0" x="217.72" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/></g>
-<g class="calendar-week" style="--delay:308ms"><rect data-date="2026-03-15" data-count="13" x="219.76" y="141.05" width="1.47" height="43.95" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-03-16" data-count="4" x="221.79" y="158.19" width="1.47" height="26.81" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-03-17" data-count="6" x="223.83" y="152.59" width="1.47" height="32.41" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-03-18" data-count="18" x="225.86" y="135.96" width="1.47" height="49.04" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-03-19" data-count="7" x="227.90" y="150.37" width="1.47" height="34.63" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-03-20" data-count="14" x="229.93" y="139.90" width="1.47" height="45.10" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-03-21" data-count="9" x="231.97" y="146.65" width="1.47" height="38.35" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:330ms"><rect data-date="2026-03-22" data-count="0" x="234.00" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2026-03-23" data-count="7" x="236.04" y="150.37" width="1.47" height="34.63" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-03-24" data-count="1" x="238.08" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-03-25" data-count="4" x="240.11" y="158.19" width="1.47" height="26.81" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-03-26" data-count="3" x="242.15" y="161.91" width="1.47" height="23.09" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-03-27" data-count="3" x="244.18" y="161.91" width="1.47" height="23.09" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-03-28" data-count="2" x="246.22" y="166.70" width="1.47" height="18.30" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:352ms"><rect data-date="2026-03-29" data-count="0" x="248.25" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2026-03-30" data-count="0" x="250.29" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2026-03-31" data-count="7" x="252.32" y="150.37" width="1.47" height="34.63" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-04-01" data-count="6" x="254.36" y="152.59" width="1.47" height="32.41" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-04-02" data-count="6" x="256.39" y="152.59" width="1.47" height="32.41" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-04-03" data-count="2" x="258.43" y="166.70" width="1.47" height="18.30" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-04-04" data-count="0" x="260.46" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/></g>
-<g class="calendar-week" style="--delay:374ms"><rect data-date="2026-04-05" data-count="10" x="262.50" y="145.06" width="1.47" height="39.94" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-04-06" data-count="3" x="264.54" y="161.91" width="1.47" height="23.09" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-04-07" data-count="1" x="266.57" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-04-08" data-count="12" x="268.61" y="142.28" width="1.47" height="42.72" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-04-09" data-count="8" x="270.64" y="148.41" width="1.47" height="36.59" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-04-10" data-count="17" x="272.68" y="136.86" width="1.47" height="48.14" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-04-11" data-count="5" x="274.71" y="155.16" width="1.47" height="29.84" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:396ms"><rect data-date="2026-04-12" data-count="0" x="276.75" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2026-04-13" data-count="0" x="278.78" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2026-04-14" data-count="0" x="280.82" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2026-04-15" data-count="2" x="282.85" y="166.70" width="1.47" height="18.30" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-04-16" data-count="0" x="284.89" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2026-04-17" data-count="0" x="286.93" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2026-04-18" data-count="6" x="288.96" y="152.59" width="1.47" height="32.41" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:418ms"><rect data-date="2026-04-19" data-count="2" x="291.00" y="166.70" width="1.47" height="18.30" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-04-20" data-count="1" x="293.03" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-04-21" data-count="1" x="295.07" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-04-22" data-count="2" x="297.10" y="166.70" width="1.47" height="18.30" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-04-23" data-count="0" x="299.14" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2026-04-24" data-count="4" x="301.17" y="158.19" width="1.47" height="26.81" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-04-25" data-count="1" x="303.21" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:440ms"><rect data-date="2026-04-26" data-count="1" x="305.24" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-04-27" data-count="1" x="307.28" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-04-28" data-count="4" x="309.31" y="158.19" width="1.47" height="26.81" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-04-29" data-count="0" x="311.35" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2026-04-30" data-count="1" x="313.39" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-05-01" data-count="0" x="315.42" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2026-05-02" data-count="2" x="317.46" y="166.70" width="1.47" height="18.30" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:462ms"><rect data-date="2026-05-03" data-count="0" x="319.49" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2026-05-04" data-count="0" x="321.53" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2026-05-05" data-count="1" x="323.56" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-05-06" data-count="0" x="325.60" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2026-05-07" data-count="0" x="327.63" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2026-05-08" data-count="0" x="329.67" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2026-05-09" data-count="0" x="331.70" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/></g>
-<g class="calendar-week" style="--delay:484ms"><rect data-date="2026-05-10" data-count="1" x="333.74" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-05-11" data-count="0" x="335.78" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2026-05-12" data-count="1" x="337.81" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-05-13" data-count="6" x="339.85" y="152.59" width="1.47" height="32.41" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-05-14" data-count="1" x="341.88" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-05-15" data-count="12" x="343.92" y="142.28" width="1.47" height="42.72" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-05-16" data-count="0" x="345.95" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/></g>
-<g class="calendar-week" style="--delay:506ms"><rect data-date="2026-05-17" data-count="3" x="347.99" y="161.91" width="1.47" height="23.09" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-05-18" data-count="1" x="350.02" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-05-19" data-count="12" x="352.06" y="142.28" width="1.47" height="42.72" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-05-20" data-count="112" x="354.09" y="106.27" width="1.47" height="78.73" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-05-21" data-count="48" x="356.13" y="120.18" width="1.47" height="64.82" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-05-22" data-count="35" x="358.17" y="125.32" width="1.47" height="59.68" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-05-23" data-count="44" x="360.20" y="121.60" width="1.47" height="63.40" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:528ms"><rect data-date="2026-05-24" data-count="58" x="362.24" y="117.09" width="1.47" height="67.91" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-05-25" data-count="170" x="364.27" y="99.37" width="1.47" height="85.63" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-05-26" data-count="190" x="366.31" y="97.52" width="1.47" height="87.48" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-05-27" data-count="8" x="368.34" y="148.41" width="1.47" height="36.59" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-05-28" data-count="80" x="370.38" y="111.81" width="1.47" height="73.19" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-05-29" data-count="34" x="372.41" y="125.79" width="1.47" height="59.21" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-05-30" data-count="50" x="374.45" y="119.52" width="1.47" height="65.48" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:550ms"><rect data-date="2026-05-31" data-count="58" x="376.48" y="117.09" width="1.47" height="67.91" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-06-01" data-count="4" x="378.52" y="158.19" width="1.47" height="26.81" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-06-02" data-count="12" x="380.55" y="142.28" width="1.47" height="42.72" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-06-03" data-count="32" x="382.59" y="126.77" width="1.47" height="58.23" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-06-04" data-count="78" x="384.63" y="112.23" width="1.47" height="72.77" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-06-05" data-count="66" x="386.66" y="114.97" width="1.47" height="70.03" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-06-06" data-count="14" x="388.70" y="139.90" width="1.47" height="45.10" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:572ms"><rect data-date="2026-06-07" data-count="31" x="390.73" y="127.28" width="1.47" height="57.72" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-06-08" data-count="14" x="392.77" y="139.90" width="1.47" height="45.10" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-06-09" data-count="22" x="394.80" y="132.78" width="1.47" height="52.22" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-06-10" data-count="48" x="396.84" y="120.18" width="1.47" height="64.82" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-06-11" data-count="31" x="398.87" y="127.28" width="1.47" height="57.72" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-06-12" data-count="22" x="400.91" y="132.78" width="1.47" height="52.22" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-06-13" data-count="12" x="402.94" y="142.28" width="1.47" height="42.72" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:594ms"><rect data-date="2026-06-14" data-count="19" x="404.98" y="135.11" width="1.47" height="49.89" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-06-15" data-count="12" x="407.02" y="142.28" width="1.47" height="42.72" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-06-16" data-count="6" x="409.05" y="152.59" width="1.47" height="32.41" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-06-17" data-count="9" x="411.09" y="146.65" width="1.47" height="38.35" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-06-18" data-count="16" x="413.12" y="137.81" width="1.47" height="47.19" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-06-19" data-count="18" x="415.16" y="135.96" width="1.47" height="49.04" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-06-20" data-count="24" x="417.19" y="131.39" width="1.47" height="53.61" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:616ms"><rect data-date="2026-06-21" data-count="11" x="419.23" y="143.61" width="1.47" height="41.39" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-06-22" data-count="13" x="421.26" y="141.05" width="1.47" height="43.95" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-06-23" data-count="11" x="423.30" y="143.61" width="1.47" height="41.39" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-06-24" data-count="17" x="425.33" y="136.86" width="1.47" height="48.14" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-06-25" data-count="10" x="427.37" y="145.06" width="1.47" height="39.94" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-06-26" data-count="45" x="429.40" y="121.23" width="1.47" height="63.77" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-06-27" data-count="22" x="431.44" y="132.78" width="1.47" height="52.22" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:638ms"><rect data-date="2026-06-28" data-count="1" x="433.48" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-06-29" data-count="7" x="435.51" y="150.37" width="1.47" height="34.63" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-06-30" data-count="8" x="437.55" y="148.41" width="1.47" height="36.59" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-07-01" data-count="9" x="439.58" y="146.65" width="1.47" height="38.35" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-07-02" data-count="14" x="441.62" y="139.90" width="1.47" height="45.10" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-07-03" data-count="11" x="443.65" y="143.61" width="1.47" height="41.39" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-07-04" data-count="1" x="445.69" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:660ms"><rect data-date="2026-07-05" data-count="1" x="447.72" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-07-06" data-count="6" x="449.76" y="152.59" width="1.47" height="32.41" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-07-07" data-count="56" x="451.79" y="117.66" width="1.47" height="67.34" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-07-08" data-count="79" x="453.83" y="112.02" width="1.47" height="72.98" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-07-09" data-count="30" x="455.87" y="127.81" width="1.47" height="57.19" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-07-10" data-count="16" x="457.90" y="137.81" width="1.47" height="47.19" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-07-11" data-count="8" x="459.94" y="148.41" width="1.47" height="36.59" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:682ms"><rect data-date="2026-07-12" data-count="24" x="461.97" y="131.39" width="1.47" height="53.61" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-07-13" data-count="15" x="464.01" y="138.82" width="1.47" height="46.18" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-07-14" data-count="1" x="466.04" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-07-15" data-count="1" x="468.08" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-07-16" data-count="3" x="470.11" y="161.91" width="1.47" height="23.09" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-07-17" data-count="2" x="472.15" y="166.70" width="1.47" height="18.30" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-07-18" data-count="2" x="474.18" y="166.70" width="1.47" height="18.30" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:704ms"><rect data-date="2026-07-19" data-count="2" x="476.22" y="166.70" width="1.47" height="18.30" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-07-20" data-count="1" x="478.25" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-07-21" data-count="2" x="480.29" y="166.70" width="1.47" height="18.30" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-07-22" data-count="12" x="482.33" y="142.28" width="1.47" height="42.72" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-07-23" data-count="1" x="484.36" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-07-24" data-count="3" x="486.40" y="161.91" width="1.47" height="23.09" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-07-25" data-count="6" x="488.43" y="152.59" width="1.47" height="32.41" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:726ms"><rect data-date="2026-07-26" data-count="5" x="490.47" y="155.16" width="1.47" height="29.84" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-07-27" data-count="20" x="492.50" y="134.29" width="1.47" height="50.71" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-07-28" data-count="5" x="494.54" y="155.16" width="1.47" height="29.84" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-07-29" data-count="12" x="496.57" y="142.28" width="1.47" height="42.72" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-07-30" data-count="15" x="498.61" y="138.82" width="1.47" height="46.18" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-07-31" data-count="19" x="500.64" y="135.11" width="1.47" height="49.89" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-08-01" data-count="10" x="502.68" y="145.06" width="1.47" height="39.94" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:748ms"><rect data-date="2026-08-02" data-count="6" x="504.72" y="152.59" width="1.47" height="32.41" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-08-03" data-count="1" x="506.75" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-08-04" data-count="13" x="508.79" y="141.05" width="1.47" height="43.95" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-08-05" data-count="17" x="510.82" y="136.86" width="1.47" height="48.14" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-08-06" data-count="15" x="512.86" y="138.82" width="1.47" height="46.18" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-08-07" data-count="7" x="514.89" y="150.37" width="1.47" height="34.63" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-08-08" data-count="1" x="516.93" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:770ms"><rect data-date="2026-08-09" data-count="3" x="518.96" y="161.91" width="1.47" height="23.09" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-08-10" data-count="9" x="521.00" y="146.65" width="1.47" height="38.35" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-08-11" data-count="5" x="523.03" y="155.16" width="1.47" height="29.84" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-08-12" data-count="13" x="525.07" y="141.05" width="1.47" height="43.95" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-08-13" data-count="15" x="527.11" y="138.82" width="1.47" height="46.18" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-08-14" data-count="24" x="529.14" y="131.39" width="1.47" height="53.61" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-08-15" data-count="11" x="531.18" y="143.61" width="1.47" height="41.39" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:792ms"><rect data-date="2026-08-16" data-count="5" x="533.21" y="155.16" width="1.47" height="29.84" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-08-17" data-count="1" x="535.25" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-08-18" data-count="19" x="537.28" y="135.11" width="1.47" height="49.89" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-08-19" data-count="26" x="539.32" y="130.11" width="1.47" height="54.89" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-08-20" data-count="18" x="541.35" y="135.96" width="1.47" height="49.04" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-08-21" data-count="81" x="543.39" y="111.61" width="1.47" height="73.39" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-08-22" data-count="114" x="545.42" y="105.97" width="1.47" height="79.03" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:814ms"><rect data-date="2026-08-23" data-count="0" x="547.46" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2026-08-24" data-count="21" x="549.49" y="133.52" width="1.47" height="51.48" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-08-25" data-count="103" x="551.53" y="107.65" width="1.47" height="77.35" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-08-26" data-count="56" x="553.57" y="117.66" width="1.47" height="67.34" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-08-27" data-count="116" x="555.60" y="105.69" width="1.47" height="79.31" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-08-28" data-count="11" x="557.64" y="143.61" width="1.47" height="41.39" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-08-29" data-count="78" x="559.67" y="112.23" width="1.47" height="72.77" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:836ms"><rect data-date="2026-08-30" data-count="85" x="561.71" y="110.81" width="1.47" height="74.19" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-08-31" data-count="87" x="563.74" y="110.43" width="1.47" height="74.57" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-09-01" data-count="111" x="565.78" y="106.41" width="1.47" height="78.59" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-09-02" data-count="109" x="567.81" y="106.71" width="1.47" height="78.29" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-09-03" data-count="61" x="569.85" y="116.26" width="1.47" height="68.74" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-09-04" data-count="64" x="571.88" y="115.48" width="1.47" height="69.52" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-09-05" data-count="45" x="573.92" y="121.23" width="1.47" height="63.77" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:858ms"><rect data-date="2026-09-06" data-count="79" x="575.96" y="112.02" width="1.47" height="72.98" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-09-07" data-count="58" x="577.99" y="117.09" width="1.47" height="67.91" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-09-08" data-count="27" x="580.03" y="129.50" width="1.47" height="55.50" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-09-09" data-count="55" x="582.06" y="117.96" width="1.47" height="67.04" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-09-10" data-count="33" x="584.10" y="126.27" width="1.47" height="58.73" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-09-11" data-count="15" x="586.13" y="138.82" width="1.47" height="46.18" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-09-12" data-count="25" x="588.17" y="130.74" width="1.47" height="54.26" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:880ms"><rect data-date="2026-09-13" data-count="24" x="590.20" y="131.39" width="1.47" height="53.61" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-09-14" data-count="14" x="592.24" y="139.90" width="1.47" height="45.10" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-09-15" data-count="33" x="594.27" y="126.27" width="1.47" height="58.73" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-09-16" data-count="15" x="596.31" y="138.82" width="1.47" height="46.18" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-09-17" data-count="7" x="598.34" y="150.37" width="1.47" height="34.63" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-09-18" data-count="17" x="600.38" y="136.86" width="1.47" height="48.14" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-09-19" data-count="13" x="602.42" y="141.05" width="1.47" height="43.95" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:902ms"><rect data-date="2026-09-20" data-count="10" x="604.45" y="145.06" width="1.47" height="39.94" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-09-21" data-count="39" x="606.49" y="123.56" width="1.47" height="61.44" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-09-22" data-count="87" x="608.52" y="110.43" width="1.47" height="74.57" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-09-23" data-count="23" x="610.56" y="132.07" width="1.47" height="52.93" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-09-24" data-count="25" x="612.59" y="130.74" width="1.47" height="54.26" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-09-25" data-count="28" x="614.63" y="128.92" width="1.47" height="56.08" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-09-26" data-count="12" x="616.66" y="142.28" width="1.47" height="42.72" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:924ms"><rect data-date="2026-09-27" data-count="29" x="618.70" y="128.35" width="1.47" height="56.65" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-09-28" data-count="54" x="620.73" y="118.26" width="1.47" height="66.74" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-09-29" data-count="87" x="622.77" y="110.43" width="1.47" height="74.57" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-09-30" data-count="43" x="624.81" y="121.97" width="1.47" height="63.03" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-10-01" data-count="18" x="626.84" y="135.96" width="1.47" height="49.04" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-10-02" data-count="55" x="628.88" y="117.96" width="1.47" height="67.04" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-10-03" data-count="62" x="630.91" y="116.00" width="1.47" height="69.00" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:946ms"><rect data-date="2026-10-04" data-count="11" x="632.95" y="143.61" width="1.47" height="41.39" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-10-05" data-count="130" x="634.98" y="103.80" width="1.47" height="81.20" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-10-06" data-count="291" x="637.02" y="90.45" width="1.47" height="94.55" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-10-07" data-count="191" x="639.05" y="97.44" width="1.47" height="87.56" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-10-08" data-count="86" x="641.09" y="110.62" width="1.47" height="74.38" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-10-09" data-count="65" x="643.12" y="115.22" width="1.47" height="69.78" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-10-10" data-count="39" x="645.16" y="123.56" width="1.47" height="61.44" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:968ms"><rect data-date="2026-10-11" data-count="83" x="647.20" y="111.21" width="1.47" height="73.79" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-10-12" data-count="100" x="649.23" y="108.14" width="1.47" height="76.86" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-10-13" data-count="162" x="651.27" y="100.16" width="1.47" height="84.84" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-10-14" data-count="98" x="653.30" y="108.47" width="1.47" height="76.53" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-10-15" data-count="115" x="655.34" y="105.83" width="1.47" height="79.17" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-10-16" data-count="118" x="657.37" y="105.40" width="1.47" height="79.60" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-10-17" data-count="141" x="659.41" y="102.46" width="1.47" height="82.54" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:990ms"><rect data-date="2026-10-18" data-count="76" x="661.44" y="112.65" width="1.47" height="72.35" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-10-19" data-count="546" x="663.48" y="80.00" width="1.47" height="105.00" fill="var(--accent)" opacity="1"/>
-<rect data-date="2026-10-20" data-count="191" x="665.51" y="97.44" width="1.47" height="87.56" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-10-21" data-count="104" x="667.55" y="107.49" width="1.47" height="77.51" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-10-22" data-count="91" x="669.58" y="109.69" width="1.47" height="75.31" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-10-23" data-count="245" x="671.62" y="93.31" width="1.47" height="91.69" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-10-24" data-count="275" x="673.66" y="91.39" width="1.47" height="93.61" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:1012ms"><rect data-date="2026-10-25" data-count="210" x="675.69" y="95.87" width="1.47" height="89.13" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-10-26" data-count="204" x="677.73" y="96.35" width="1.47" height="88.65" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-10-27" data-count="89" x="679.76" y="110.06" width="1.47" height="74.94" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-10-28" data-count="156" x="681.80" y="100.79" width="1.47" height="84.21" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-10-29" data-count="98" x="683.83" y="108.47" width="1.47" height="76.53" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-10-30" data-count="134" x="685.87" y="103.30" width="1.47" height="81.70" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-10-31" data-count="110" x="687.90" y="106.56" width="1.47" height="78.44" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:1034ms"><rect data-date="2026-11-01" data-count="101" x="689.94" y="107.97" width="1.47" height="77.03" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-11-02" data-count="96" x="691.97" y="108.81" width="1.47" height="76.19" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-11-03" data-count="292" x="694.01" y="90.40" width="1.47" height="94.60" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-11-04" data-count="220" x="696.05" y="95.09" width="1.47" height="89.91" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-11-05" data-count="38" x="698.08" y="123.98" width="1.47" height="61.02" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-11-06" data-count="50" x="700.12" y="119.52" width="1.47" height="65.48" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-11-07" data-count="28" x="702.15" y="128.92" width="1.47" height="56.08" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:1056ms"><rect data-date="2026-11-08" data-count="14" x="704.19" y="139.90" width="1.47" height="45.10" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-11-09" data-count="13" x="706.22" y="141.05" width="1.47" height="43.95" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-11-10" data-count="6" x="708.26" y="152.59" width="1.47" height="32.41" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-11-11" data-count="1" x="710.29" y="173.46" width="1.47" height="11.54" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-11-12" data-count="43" x="712.33" y="121.97" width="1.47" height="63.03" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-11-13" data-count="19" x="714.36" y="135.11" width="1.47" height="49.89" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-11-14" data-count="24" x="716.40" y="131.39" width="1.47" height="53.61" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:1078ms"><rect data-date="2026-11-15" data-count="19" x="718.43" y="135.11" width="1.47" height="49.89" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-11-16" data-count="69" x="720.47" y="114.24" width="1.47" height="70.76" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-11-17" data-count="14" x="722.51" y="139.90" width="1.47" height="45.10" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-11-18" data-count="79" x="724.54" y="112.02" width="1.47" height="72.98" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-11-19" data-count="2" x="726.58" y="166.70" width="1.47" height="18.30" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-11-20" data-count="48" x="728.61" y="120.18" width="1.47" height="64.82" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-11-21" data-count="59" x="730.65" y="116.81" width="1.47" height="68.19" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:1100ms"><rect data-date="2026-11-22" data-count="97" x="732.68" y="108.64" width="1.47" height="76.36" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-11-23" data-count="23" x="734.72" y="132.07" width="1.47" height="52.93" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-11-24" data-count="44" x="736.75" y="121.60" width="1.47" height="63.40" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-11-25" data-count="24" x="738.79" y="131.39" width="1.47" height="53.61" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-11-26" data-count="9" x="740.82" y="146.65" width="1.47" height="38.35" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-11-27" data-count="33" x="742.86" y="126.27" width="1.47" height="58.73" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-11-28" data-count="35" x="744.90" y="125.32" width="1.47" height="59.68" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:1122ms"><rect data-date="2026-11-29" data-count="32" x="746.93" y="126.77" width="1.47" height="58.23" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-11-30" data-count="9" x="748.97" y="146.65" width="1.47" height="38.35" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-12-01" data-count="0" x="751.00" y="185.00" width="1.47" height="1.00" fill="var(--line)" opacity="1"/>
-<rect data-date="2026-12-02" data-count="24" x="753.04" y="131.39" width="1.47" height="53.61" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-12-03" data-count="63" x="755.07" y="115.73" width="1.47" height="69.27" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-12-04" data-count="43" x="757.11" y="121.97" width="1.47" height="63.03" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-12-05" data-count="23" x="759.14" y="132.07" width="1.47" height="52.93" fill="var(--accent)" opacity="0.78"/></g>
-<g class="calendar-week" style="--delay:1144ms"><rect data-date="2026-12-06" data-count="66" x="761.18" y="114.97" width="1.47" height="70.03" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-12-07" data-count="18" x="763.21" y="135.96" width="1.47" height="49.04" fill="var(--accent)" opacity="0.78"/>
-<rect data-date="2026-12-08" data-count="14" x="765.25" y="139.90" width="1.47" height="45.10" fill="var(--accent)" opacity="0.78"/></g>
+<text x="133.67" y="210" fill="var(--muted)" font-size="15" font-weight="400" text-anchor="start">Feb</text>
+<text x="253.44" y="210" fill="var(--muted)" font-size="15" font-weight="400" text-anchor="start">Apr</text>
+<text x="377.26" y="210" fill="var(--muted)" font-size="15" font-weight="400" text-anchor="start">Jun</text>
+<text x="501.08" y="210" fill="var(--muted)" font-size="15" font-weight="400" text-anchor="start">Aug</text>
+<text x="624.91" y="210" fill="var(--muted)" font-size="15" font-weight="400" text-anchor="start">Oct</text>
+<g class="calendar-week" style="--delay:0ms"><rect data-date="2025-12-07" data-count="0" x="20.28" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2025-12-08" data-count="0" x="22.31" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2025-12-09" data-count="0" x="24.34" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2025-12-10" data-count="0" x="26.37" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2025-12-11" data-count="0" x="28.40" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2025-12-12" data-count="0" x="30.43" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2025-12-13" data-count="0" x="32.46" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/></g>
+<g class="calendar-week" style="--delay:22ms"><rect data-date="2025-12-14" data-count="0" x="34.49" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2025-12-15" data-count="12" x="36.52" y="142.28" width="1.46" height="42.72" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2025-12-16" data-count="27" x="38.55" y="129.50" width="1.46" height="55.50" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2025-12-17" data-count="24" x="40.58" y="131.39" width="1.46" height="53.61" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2025-12-18" data-count="20" x="42.61" y="134.29" width="1.46" height="50.71" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2025-12-19" data-count="20" x="44.64" y="134.29" width="1.46" height="50.71" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2025-12-20" data-count="2" x="46.67" y="166.70" width="1.46" height="18.30" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:44ms"><rect data-date="2025-12-21" data-count="5" x="48.70" y="155.16" width="1.46" height="29.84" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2025-12-22" data-count="7" x="50.73" y="150.37" width="1.46" height="34.63" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2025-12-23" data-count="1" x="52.76" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2025-12-24" data-count="13" x="54.79" y="141.05" width="1.46" height="43.95" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2025-12-25" data-count="9" x="56.82" y="146.65" width="1.46" height="38.35" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2025-12-26" data-count="1" x="58.85" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2025-12-27" data-count="7" x="60.88" y="150.37" width="1.46" height="34.63" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:66ms"><rect data-date="2025-12-28" data-count="12" x="62.91" y="142.28" width="1.46" height="42.72" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2025-12-29" data-count="17" x="64.94" y="136.86" width="1.46" height="48.14" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2025-12-30" data-count="21" x="66.97" y="133.52" width="1.46" height="51.48" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2025-12-31" data-count="0" x="69.00" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2026-01-01" data-count="6" x="71.03" y="152.59" width="1.46" height="32.41" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-01-02" data-count="13" x="73.06" y="141.05" width="1.46" height="43.95" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-01-03" data-count="3" x="75.09" y="161.91" width="1.46" height="23.09" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:88ms"><rect data-date="2026-01-04" data-count="0" x="77.12" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2026-01-05" data-count="1" x="79.15" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-01-06" data-count="6" x="81.18" y="152.59" width="1.46" height="32.41" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-01-07" data-count="6" x="83.21" y="152.59" width="1.46" height="32.41" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-01-08" data-count="12" x="85.24" y="142.28" width="1.46" height="42.72" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-01-09" data-count="10" x="87.27" y="145.06" width="1.46" height="39.94" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-01-10" data-count="7" x="89.30" y="150.37" width="1.46" height="34.63" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:110ms"><rect data-date="2026-01-11" data-count="12" x="91.33" y="142.28" width="1.46" height="42.72" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-01-12" data-count="16" x="93.36" y="137.81" width="1.46" height="47.19" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-01-13" data-count="2" x="95.39" y="166.70" width="1.46" height="18.30" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-01-14" data-count="0" x="97.42" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2026-01-15" data-count="1" x="99.45" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-01-16" data-count="0" x="101.48" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2026-01-17" data-count="0" x="103.51" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/></g>
+<g class="calendar-week" style="--delay:132ms"><rect data-date="2026-01-18" data-count="1" x="105.54" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-01-19" data-count="0" x="107.57" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2026-01-20" data-count="5" x="109.60" y="155.16" width="1.46" height="29.84" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-01-21" data-count="21" x="111.63" y="133.52" width="1.46" height="51.48" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-01-22" data-count="3" x="113.66" y="161.91" width="1.46" height="23.09" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-01-23" data-count="7" x="115.69" y="150.37" width="1.46" height="34.63" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-01-24" data-count="7" x="117.72" y="150.37" width="1.46" height="34.63" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:154ms"><rect data-date="2026-01-25" data-count="3" x="119.75" y="161.91" width="1.46" height="23.09" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-01-26" data-count="1" x="121.78" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-01-27" data-count="30" x="123.81" y="127.81" width="1.46" height="57.19" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-01-28" data-count="25" x="125.84" y="130.74" width="1.46" height="54.26" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-01-29" data-count="1" x="127.87" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-01-30" data-count="2" x="129.90" y="166.70" width="1.46" height="18.30" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-01-31" data-count="10" x="131.93" y="145.06" width="1.46" height="39.94" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:176ms"><rect data-date="2026-02-01" data-count="4" x="133.96" y="158.19" width="1.46" height="26.81" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-02-02" data-count="20" x="135.99" y="134.29" width="1.46" height="50.71" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-02-03" data-count="0" x="138.02" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2026-02-04" data-count="15" x="140.05" y="138.82" width="1.46" height="46.18" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-02-05" data-count="7" x="142.08" y="150.37" width="1.46" height="34.63" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-02-06" data-count="3" x="144.11" y="161.91" width="1.46" height="23.09" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-02-07" data-count="16" x="146.14" y="137.81" width="1.46" height="47.19" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:198ms"><rect data-date="2026-02-08" data-count="3" x="148.17" y="161.91" width="1.46" height="23.09" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-02-09" data-count="4" x="150.20" y="158.19" width="1.46" height="26.81" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-02-10" data-count="54" x="152.23" y="118.26" width="1.46" height="66.74" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-02-11" data-count="6" x="154.26" y="152.59" width="1.46" height="32.41" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-02-12" data-count="12" x="156.29" y="142.28" width="1.46" height="42.72" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-02-13" data-count="18" x="158.32" y="135.96" width="1.46" height="49.04" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-02-14" data-count="9" x="160.35" y="146.65" width="1.46" height="38.35" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:220ms"><rect data-date="2026-02-15" data-count="3" x="162.38" y="161.91" width="1.46" height="23.09" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-02-16" data-count="7" x="164.41" y="150.37" width="1.46" height="34.63" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-02-17" data-count="8" x="166.44" y="148.41" width="1.46" height="36.59" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-02-18" data-count="11" x="168.47" y="143.61" width="1.46" height="41.39" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-02-19" data-count="13" x="170.50" y="141.05" width="1.46" height="43.95" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-02-20" data-count="24" x="172.53" y="131.39" width="1.46" height="53.61" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-02-21" data-count="17" x="174.56" y="136.86" width="1.46" height="48.14" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:242ms"><rect data-date="2026-02-22" data-count="2" x="176.59" y="166.70" width="1.46" height="18.30" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-02-23" data-count="2" x="178.62" y="166.70" width="1.46" height="18.30" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-02-24" data-count="9" x="180.65" y="146.65" width="1.46" height="38.35" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-02-25" data-count="13" x="182.68" y="141.05" width="1.46" height="43.95" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-02-26" data-count="21" x="184.71" y="133.52" width="1.46" height="51.48" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-02-27" data-count="16" x="186.74" y="137.81" width="1.46" height="47.19" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-02-28" data-count="6" x="188.77" y="152.59" width="1.46" height="32.41" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:264ms"><rect data-date="2026-03-01" data-count="0" x="190.80" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2026-03-02" data-count="15" x="192.82" y="138.82" width="1.46" height="46.18" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-03-03" data-count="6" x="194.85" y="152.59" width="1.46" height="32.41" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-03-04" data-count="5" x="196.88" y="155.16" width="1.46" height="29.84" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-03-05" data-count="5" x="198.91" y="155.16" width="1.46" height="29.84" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-03-06" data-count="5" x="200.94" y="155.16" width="1.46" height="29.84" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-03-07" data-count="0" x="202.97" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/></g>
+<g class="calendar-week" style="--delay:286ms"><rect data-date="2026-03-08" data-count="3" x="205.00" y="161.91" width="1.46" height="23.09" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-03-09" data-count="4" x="207.03" y="158.19" width="1.46" height="26.81" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-03-10" data-count="1" x="209.06" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-03-11" data-count="0" x="211.09" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2026-03-12" data-count="3" x="213.12" y="161.91" width="1.46" height="23.09" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-03-13" data-count="3" x="215.15" y="161.91" width="1.46" height="23.09" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-03-14" data-count="0" x="217.18" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/></g>
+<g class="calendar-week" style="--delay:308ms"><rect data-date="2026-03-15" data-count="13" x="219.21" y="141.05" width="1.46" height="43.95" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-03-16" data-count="4" x="221.24" y="158.19" width="1.46" height="26.81" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-03-17" data-count="6" x="223.27" y="152.59" width="1.46" height="32.41" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-03-18" data-count="18" x="225.30" y="135.96" width="1.46" height="49.04" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-03-19" data-count="7" x="227.33" y="150.37" width="1.46" height="34.63" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-03-20" data-count="14" x="229.36" y="139.90" width="1.46" height="45.10" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-03-21" data-count="9" x="231.39" y="146.65" width="1.46" height="38.35" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:330ms"><rect data-date="2026-03-22" data-count="0" x="233.42" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2026-03-23" data-count="7" x="235.45" y="150.37" width="1.46" height="34.63" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-03-24" data-count="1" x="237.48" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-03-25" data-count="4" x="239.51" y="158.19" width="1.46" height="26.81" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-03-26" data-count="3" x="241.54" y="161.91" width="1.46" height="23.09" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-03-27" data-count="3" x="243.57" y="161.91" width="1.46" height="23.09" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-03-28" data-count="2" x="245.60" y="166.70" width="1.46" height="18.30" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:352ms"><rect data-date="2026-03-29" data-count="0" x="247.63" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2026-03-30" data-count="0" x="249.66" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2026-03-31" data-count="7" x="251.69" y="150.37" width="1.46" height="34.63" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-04-01" data-count="6" x="253.72" y="152.59" width="1.46" height="32.41" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-04-02" data-count="6" x="255.75" y="152.59" width="1.46" height="32.41" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-04-03" data-count="2" x="257.78" y="166.70" width="1.46" height="18.30" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-04-04" data-count="0" x="259.81" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/></g>
+<g class="calendar-week" style="--delay:374ms"><rect data-date="2026-04-05" data-count="10" x="261.84" y="145.06" width="1.46" height="39.94" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-04-06" data-count="3" x="263.87" y="161.91" width="1.46" height="23.09" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-04-07" data-count="1" x="265.90" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-04-08" data-count="12" x="267.93" y="142.28" width="1.46" height="42.72" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-04-09" data-count="8" x="269.96" y="148.41" width="1.46" height="36.59" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-04-10" data-count="17" x="271.99" y="136.86" width="1.46" height="48.14" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-04-11" data-count="5" x="274.02" y="155.16" width="1.46" height="29.84" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:396ms"><rect data-date="2026-04-12" data-count="0" x="276.05" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2026-04-13" data-count="0" x="278.08" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2026-04-14" data-count="0" x="280.11" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2026-04-15" data-count="2" x="282.14" y="166.70" width="1.46" height="18.30" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-04-16" data-count="0" x="284.17" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2026-04-17" data-count="0" x="286.20" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2026-04-18" data-count="6" x="288.23" y="152.59" width="1.46" height="32.41" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:418ms"><rect data-date="2026-04-19" data-count="2" x="290.26" y="166.70" width="1.46" height="18.30" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-04-20" data-count="1" x="292.29" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-04-21" data-count="1" x="294.32" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-04-22" data-count="2" x="296.35" y="166.70" width="1.46" height="18.30" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-04-23" data-count="0" x="298.38" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2026-04-24" data-count="4" x="300.41" y="158.19" width="1.46" height="26.81" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-04-25" data-count="1" x="302.44" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:440ms"><rect data-date="2026-04-26" data-count="1" x="304.47" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-04-27" data-count="1" x="306.50" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-04-28" data-count="4" x="308.53" y="158.19" width="1.46" height="26.81" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-04-29" data-count="0" x="310.56" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2026-04-30" data-count="1" x="312.59" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-05-01" data-count="0" x="314.62" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2026-05-02" data-count="2" x="316.65" y="166.70" width="1.46" height="18.30" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:462ms"><rect data-date="2026-05-03" data-count="0" x="318.68" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2026-05-04" data-count="0" x="320.71" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2026-05-05" data-count="1" x="322.74" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-05-06" data-count="0" x="324.77" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2026-05-07" data-count="0" x="326.80" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2026-05-08" data-count="0" x="328.83" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2026-05-09" data-count="0" x="330.86" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/></g>
+<g class="calendar-week" style="--delay:484ms"><rect data-date="2026-05-10" data-count="1" x="332.89" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-05-11" data-count="0" x="334.92" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2026-05-12" data-count="1" x="336.95" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-05-13" data-count="6" x="338.98" y="152.59" width="1.46" height="32.41" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-05-14" data-count="1" x="341.01" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-05-15" data-count="12" x="343.04" y="142.28" width="1.46" height="42.72" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-05-16" data-count="0" x="345.07" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/></g>
+<g class="calendar-week" style="--delay:506ms"><rect data-date="2026-05-17" data-count="3" x="347.10" y="161.91" width="1.46" height="23.09" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-05-18" data-count="1" x="349.13" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-05-19" data-count="12" x="351.16" y="142.28" width="1.46" height="42.72" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-05-20" data-count="112" x="353.19" y="106.27" width="1.46" height="78.73" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-05-21" data-count="48" x="355.22" y="120.18" width="1.46" height="64.82" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-05-22" data-count="35" x="357.25" y="125.32" width="1.46" height="59.68" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-05-23" data-count="44" x="359.28" y="121.60" width="1.46" height="63.40" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:528ms"><rect data-date="2026-05-24" data-count="58" x="361.31" y="117.09" width="1.46" height="67.91" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-05-25" data-count="170" x="363.34" y="99.37" width="1.46" height="85.63" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-05-26" data-count="190" x="365.37" y="97.52" width="1.46" height="87.48" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-05-27" data-count="8" x="367.40" y="148.41" width="1.46" height="36.59" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-05-28" data-count="80" x="369.43" y="111.81" width="1.46" height="73.19" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-05-29" data-count="34" x="371.46" y="125.79" width="1.46" height="59.21" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-05-30" data-count="50" x="373.49" y="119.52" width="1.46" height="65.48" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:550ms"><rect data-date="2026-05-31" data-count="58" x="375.52" y="117.09" width="1.46" height="67.91" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-06-01" data-count="4" x="377.55" y="158.19" width="1.46" height="26.81" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-06-02" data-count="12" x="379.57" y="142.28" width="1.46" height="42.72" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-06-03" data-count="32" x="381.60" y="126.77" width="1.46" height="58.23" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-06-04" data-count="78" x="383.63" y="112.23" width="1.46" height="72.77" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-06-05" data-count="66" x="385.66" y="114.97" width="1.46" height="70.03" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-06-06" data-count="14" x="387.69" y="139.90" width="1.46" height="45.10" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:572ms"><rect data-date="2026-06-07" data-count="31" x="389.72" y="127.28" width="1.46" height="57.72" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-06-08" data-count="14" x="391.75" y="139.90" width="1.46" height="45.10" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-06-09" data-count="22" x="393.78" y="132.78" width="1.46" height="52.22" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-06-10" data-count="48" x="395.81" y="120.18" width="1.46" height="64.82" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-06-11" data-count="31" x="397.84" y="127.28" width="1.46" height="57.72" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-06-12" data-count="22" x="399.87" y="132.78" width="1.46" height="52.22" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-06-13" data-count="12" x="401.90" y="142.28" width="1.46" height="42.72" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:594ms"><rect data-date="2026-06-14" data-count="19" x="403.93" y="135.11" width="1.46" height="49.89" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-06-15" data-count="12" x="405.96" y="142.28" width="1.46" height="42.72" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-06-16" data-count="6" x="407.99" y="152.59" width="1.46" height="32.41" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-06-17" data-count="9" x="410.02" y="146.65" width="1.46" height="38.35" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-06-18" data-count="16" x="412.05" y="137.81" width="1.46" height="47.19" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-06-19" data-count="18" x="414.08" y="135.96" width="1.46" height="49.04" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-06-20" data-count="24" x="416.11" y="131.39" width="1.46" height="53.61" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:616ms"><rect data-date="2026-06-21" data-count="11" x="418.14" y="143.61" width="1.46" height="41.39" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-06-22" data-count="13" x="420.17" y="141.05" width="1.46" height="43.95" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-06-23" data-count="11" x="422.20" y="143.61" width="1.46" height="41.39" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-06-24" data-count="17" x="424.23" y="136.86" width="1.46" height="48.14" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-06-25" data-count="10" x="426.26" y="145.06" width="1.46" height="39.94" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-06-26" data-count="45" x="428.29" y="121.23" width="1.46" height="63.77" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-06-27" data-count="22" x="430.32" y="132.78" width="1.46" height="52.22" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:638ms"><rect data-date="2026-06-28" data-count="1" x="432.35" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-06-29" data-count="7" x="434.38" y="150.37" width="1.46" height="34.63" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-06-30" data-count="8" x="436.41" y="148.41" width="1.46" height="36.59" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-07-01" data-count="9" x="438.44" y="146.65" width="1.46" height="38.35" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-07-02" data-count="14" x="440.47" y="139.90" width="1.46" height="45.10" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-07-03" data-count="11" x="442.50" y="143.61" width="1.46" height="41.39" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-07-04" data-count="1" x="444.53" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:660ms"><rect data-date="2026-07-05" data-count="1" x="446.56" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-07-06" data-count="6" x="448.59" y="152.59" width="1.46" height="32.41" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-07-07" data-count="56" x="450.62" y="117.66" width="1.46" height="67.34" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-07-08" data-count="79" x="452.65" y="112.02" width="1.46" height="72.98" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-07-09" data-count="30" x="454.68" y="127.81" width="1.46" height="57.19" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-07-10" data-count="16" x="456.71" y="137.81" width="1.46" height="47.19" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-07-11" data-count="8" x="458.74" y="148.41" width="1.46" height="36.59" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:682ms"><rect data-date="2026-07-12" data-count="24" x="460.77" y="131.39" width="1.46" height="53.61" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-07-13" data-count="15" x="462.80" y="138.82" width="1.46" height="46.18" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-07-14" data-count="1" x="464.83" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-07-15" data-count="1" x="466.86" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-07-16" data-count="3" x="468.89" y="161.91" width="1.46" height="23.09" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-07-17" data-count="2" x="470.92" y="166.70" width="1.46" height="18.30" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-07-18" data-count="2" x="472.95" y="166.70" width="1.46" height="18.30" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:704ms"><rect data-date="2026-07-19" data-count="2" x="474.98" y="166.70" width="1.46" height="18.30" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-07-20" data-count="1" x="477.01" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-07-21" data-count="2" x="479.04" y="166.70" width="1.46" height="18.30" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-07-22" data-count="12" x="481.07" y="142.28" width="1.46" height="42.72" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-07-23" data-count="1" x="483.10" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-07-24" data-count="3" x="485.13" y="161.91" width="1.46" height="23.09" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-07-25" data-count="6" x="487.16" y="152.59" width="1.46" height="32.41" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:726ms"><rect data-date="2026-07-26" data-count="5" x="489.19" y="155.16" width="1.46" height="29.84" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-07-27" data-count="20" x="491.22" y="134.29" width="1.46" height="50.71" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-07-28" data-count="5" x="493.25" y="155.16" width="1.46" height="29.84" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-07-29" data-count="12" x="495.28" y="142.28" width="1.46" height="42.72" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-07-30" data-count="15" x="497.31" y="138.82" width="1.46" height="46.18" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-07-31" data-count="19" x="499.34" y="135.11" width="1.46" height="49.89" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-08-01" data-count="10" x="501.37" y="145.06" width="1.46" height="39.94" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:748ms"><rect data-date="2026-08-02" data-count="6" x="503.40" y="152.59" width="1.46" height="32.41" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-08-03" data-count="1" x="505.43" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-08-04" data-count="13" x="507.46" y="141.05" width="1.46" height="43.95" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-08-05" data-count="17" x="509.49" y="136.86" width="1.46" height="48.14" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-08-06" data-count="15" x="511.52" y="138.82" width="1.46" height="46.18" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-08-07" data-count="7" x="513.55" y="150.37" width="1.46" height="34.63" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-08-08" data-count="1" x="515.58" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:770ms"><rect data-date="2026-08-09" data-count="3" x="517.61" y="161.91" width="1.46" height="23.09" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-08-10" data-count="9" x="519.64" y="146.65" width="1.46" height="38.35" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-08-11" data-count="5" x="521.67" y="155.16" width="1.46" height="29.84" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-08-12" data-count="13" x="523.70" y="141.05" width="1.46" height="43.95" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-08-13" data-count="15" x="525.73" y="138.82" width="1.46" height="46.18" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-08-14" data-count="24" x="527.76" y="131.39" width="1.46" height="53.61" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-08-15" data-count="11" x="529.79" y="143.61" width="1.46" height="41.39" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:792ms"><rect data-date="2026-08-16" data-count="5" x="531.82" y="155.16" width="1.46" height="29.84" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-08-17" data-count="1" x="533.85" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-08-18" data-count="19" x="535.88" y="135.11" width="1.46" height="49.89" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-08-19" data-count="26" x="537.91" y="130.11" width="1.46" height="54.89" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-08-20" data-count="18" x="539.94" y="135.96" width="1.46" height="49.04" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-08-21" data-count="81" x="541.97" y="111.61" width="1.46" height="73.39" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-08-22" data-count="114" x="544.00" y="105.97" width="1.46" height="79.03" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:814ms"><rect data-date="2026-08-23" data-count="0" x="546.03" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2026-08-24" data-count="21" x="548.06" y="133.52" width="1.46" height="51.48" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-08-25" data-count="103" x="550.09" y="107.65" width="1.46" height="77.35" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-08-26" data-count="56" x="552.12" y="117.66" width="1.46" height="67.34" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-08-27" data-count="116" x="554.15" y="105.69" width="1.46" height="79.31" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-08-28" data-count="11" x="556.18" y="143.61" width="1.46" height="41.39" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-08-29" data-count="78" x="558.21" y="112.23" width="1.46" height="72.77" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:836ms"><rect data-date="2026-08-30" data-count="85" x="560.24" y="110.81" width="1.46" height="74.19" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-08-31" data-count="87" x="562.27" y="110.43" width="1.46" height="74.57" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-09-01" data-count="111" x="564.30" y="106.41" width="1.46" height="78.59" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-09-02" data-count="109" x="566.32" y="106.71" width="1.46" height="78.29" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-09-03" data-count="61" x="568.35" y="116.26" width="1.46" height="68.74" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-09-04" data-count="64" x="570.38" y="115.48" width="1.46" height="69.52" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-09-05" data-count="45" x="572.41" y="121.23" width="1.46" height="63.77" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:858ms"><rect data-date="2026-09-06" data-count="79" x="574.44" y="112.02" width="1.46" height="72.98" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-09-07" data-count="58" x="576.47" y="117.09" width="1.46" height="67.91" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-09-08" data-count="27" x="578.50" y="129.50" width="1.46" height="55.50" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-09-09" data-count="55" x="580.53" y="117.96" width="1.46" height="67.04" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-09-10" data-count="33" x="582.56" y="126.27" width="1.46" height="58.73" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-09-11" data-count="15" x="584.59" y="138.82" width="1.46" height="46.18" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-09-12" data-count="25" x="586.62" y="130.74" width="1.46" height="54.26" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:880ms"><rect data-date="2026-09-13" data-count="24" x="588.65" y="131.39" width="1.46" height="53.61" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-09-14" data-count="14" x="590.68" y="139.90" width="1.46" height="45.10" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-09-15" data-count="33" x="592.71" y="126.27" width="1.46" height="58.73" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-09-16" data-count="15" x="594.74" y="138.82" width="1.46" height="46.18" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-09-17" data-count="7" x="596.77" y="150.37" width="1.46" height="34.63" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-09-18" data-count="17" x="598.80" y="136.86" width="1.46" height="48.14" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-09-19" data-count="13" x="600.83" y="141.05" width="1.46" height="43.95" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:902ms"><rect data-date="2026-09-20" data-count="10" x="602.86" y="145.06" width="1.46" height="39.94" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-09-21" data-count="39" x="604.89" y="123.56" width="1.46" height="61.44" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-09-22" data-count="87" x="606.92" y="110.43" width="1.46" height="74.57" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-09-23" data-count="23" x="608.95" y="132.07" width="1.46" height="52.93" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-09-24" data-count="25" x="610.98" y="130.74" width="1.46" height="54.26" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-09-25" data-count="28" x="613.01" y="128.92" width="1.46" height="56.08" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-09-26" data-count="12" x="615.04" y="142.28" width="1.46" height="42.72" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:924ms"><rect data-date="2026-09-27" data-count="29" x="617.07" y="128.35" width="1.46" height="56.65" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-09-28" data-count="54" x="619.10" y="118.26" width="1.46" height="66.74" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-09-29" data-count="87" x="621.13" y="110.43" width="1.46" height="74.57" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-09-30" data-count="43" x="623.16" y="121.97" width="1.46" height="63.03" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-10-01" data-count="18" x="625.19" y="135.96" width="1.46" height="49.04" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-10-02" data-count="55" x="627.22" y="117.96" width="1.46" height="67.04" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-10-03" data-count="62" x="629.25" y="116.00" width="1.46" height="69.00" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:946ms"><rect data-date="2026-10-04" data-count="11" x="631.28" y="143.61" width="1.46" height="41.39" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-10-05" data-count="130" x="633.31" y="103.80" width="1.46" height="81.20" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-10-06" data-count="291" x="635.34" y="90.45" width="1.46" height="94.55" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-10-07" data-count="191" x="637.37" y="97.44" width="1.46" height="87.56" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-10-08" data-count="86" x="639.40" y="110.62" width="1.46" height="74.38" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-10-09" data-count="65" x="641.43" y="115.22" width="1.46" height="69.78" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-10-10" data-count="39" x="643.46" y="123.56" width="1.46" height="61.44" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:968ms"><rect data-date="2026-10-11" data-count="83" x="645.49" y="111.21" width="1.46" height="73.79" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-10-12" data-count="100" x="647.52" y="108.14" width="1.46" height="76.86" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-10-13" data-count="162" x="649.55" y="100.16" width="1.46" height="84.84" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-10-14" data-count="98" x="651.58" y="108.47" width="1.46" height="76.53" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-10-15" data-count="115" x="653.61" y="105.83" width="1.46" height="79.17" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-10-16" data-count="118" x="655.64" y="105.40" width="1.46" height="79.60" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-10-17" data-count="141" x="657.67" y="102.46" width="1.46" height="82.54" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:990ms"><rect data-date="2026-10-18" data-count="76" x="659.70" y="112.65" width="1.46" height="72.35" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-10-19" data-count="546" x="661.73" y="80.00" width="1.46" height="105.00" fill="var(--accent)" opacity="1"/>
+<rect data-date="2026-10-20" data-count="191" x="663.76" y="97.44" width="1.46" height="87.56" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-10-21" data-count="104" x="665.79" y="107.49" width="1.46" height="77.51" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-10-22" data-count="91" x="667.82" y="109.69" width="1.46" height="75.31" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-10-23" data-count="245" x="669.85" y="93.31" width="1.46" height="91.69" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-10-24" data-count="275" x="671.88" y="91.39" width="1.46" height="93.61" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:1012ms"><rect data-date="2026-10-25" data-count="210" x="673.91" y="95.87" width="1.46" height="89.13" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-10-26" data-count="204" x="675.94" y="96.35" width="1.46" height="88.65" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-10-27" data-count="89" x="677.97" y="110.06" width="1.46" height="74.94" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-10-28" data-count="156" x="680.00" y="100.79" width="1.46" height="84.21" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-10-29" data-count="98" x="682.03" y="108.47" width="1.46" height="76.53" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-10-30" data-count="134" x="684.06" y="103.30" width="1.46" height="81.70" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-10-31" data-count="110" x="686.09" y="106.56" width="1.46" height="78.44" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:1034ms"><rect data-date="2026-11-01" data-count="101" x="688.12" y="107.97" width="1.46" height="77.03" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-11-02" data-count="96" x="690.15" y="108.81" width="1.46" height="76.19" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-11-03" data-count="292" x="692.18" y="90.40" width="1.46" height="94.60" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-11-04" data-count="220" x="694.21" y="95.09" width="1.46" height="89.91" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-11-05" data-count="38" x="696.24" y="123.98" width="1.46" height="61.02" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-11-06" data-count="50" x="698.27" y="119.52" width="1.46" height="65.48" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-11-07" data-count="28" x="700.30" y="128.92" width="1.46" height="56.08" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:1056ms"><rect data-date="2026-11-08" data-count="14" x="702.33" y="139.90" width="1.46" height="45.10" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-11-09" data-count="13" x="704.36" y="141.05" width="1.46" height="43.95" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-11-10" data-count="6" x="706.39" y="152.59" width="1.46" height="32.41" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-11-11" data-count="1" x="708.42" y="173.46" width="1.46" height="11.54" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-11-12" data-count="43" x="710.45" y="121.97" width="1.46" height="63.03" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-11-13" data-count="19" x="712.48" y="135.11" width="1.46" height="49.89" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-11-14" data-count="24" x="714.51" y="131.39" width="1.46" height="53.61" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:1078ms"><rect data-date="2026-11-15" data-count="19" x="716.54" y="135.11" width="1.46" height="49.89" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-11-16" data-count="69" x="718.57" y="114.24" width="1.46" height="70.76" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-11-17" data-count="14" x="720.60" y="139.90" width="1.46" height="45.10" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-11-18" data-count="79" x="722.63" y="112.02" width="1.46" height="72.98" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-11-19" data-count="2" x="724.66" y="166.70" width="1.46" height="18.30" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-11-20" data-count="48" x="726.69" y="120.18" width="1.46" height="64.82" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-11-21" data-count="59" x="728.72" y="116.81" width="1.46" height="68.19" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:1100ms"><rect data-date="2026-11-22" data-count="97" x="730.75" y="108.64" width="1.46" height="76.36" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-11-23" data-count="23" x="732.78" y="132.07" width="1.46" height="52.93" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-11-24" data-count="44" x="734.81" y="121.60" width="1.46" height="63.40" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-11-25" data-count="24" x="736.84" y="131.39" width="1.46" height="53.61" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-11-26" data-count="9" x="738.87" y="146.65" width="1.46" height="38.35" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-11-27" data-count="33" x="740.90" y="126.27" width="1.46" height="58.73" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-11-28" data-count="35" x="742.93" y="125.32" width="1.46" height="59.68" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:1122ms"><rect data-date="2026-11-29" data-count="32" x="744.96" y="126.77" width="1.46" height="58.23" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-11-30" data-count="9" x="746.99" y="146.65" width="1.46" height="38.35" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-12-01" data-count="0" x="749.02" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/>
+<rect data-date="2026-12-02" data-count="24" x="751.05" y="131.39" width="1.46" height="53.61" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-12-03" data-count="63" x="753.07" y="115.73" width="1.46" height="69.27" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-12-04" data-count="43" x="755.10" y="121.97" width="1.46" height="63.03" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-12-05" data-count="23" x="757.13" y="132.07" width="1.46" height="52.93" fill="var(--accent)" opacity="0.78"/></g>
+<g class="calendar-week" style="--delay:1144ms"><rect data-date="2026-12-06" data-count="66" x="759.16" y="114.97" width="1.46" height="70.03" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-12-07" data-count="18" x="761.19" y="135.96" width="1.46" height="49.04" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-12-08" data-count="14" x="763.22" y="139.90" width="1.46" height="45.10" fill="var(--accent)" opacity="0.78"/>
+<rect data-date="2026-12-09" data-count="0" x="765.25" y="185.00" width="1.46" height="1.00" fill="var(--line)" opacity="1"/></g>
 </g></svg>
