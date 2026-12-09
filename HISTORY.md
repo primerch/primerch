@@ -25,12 +25,12 @@ Every public upstream PR, with the most recent merges first. This page refreshes
 | Project / PR | Contribution |
 | --- | --- |
 | [steipete/CodexBar #5298](https://github.com/steipete/CodexBar/pull/5298) | Read Antigravity quota from the official CLI status line |
-| [convex/better-auth #495](https://github.com/convex/better-auth/pull/495) | fix(adapter): allow creation and expiry range filters together |
-| [convex/convex-backend #673](https://github.com/convex/convex-backend/pull/673) | fix(cli): resolve hoisted external packages in workspaces |
-| [convex/better-auth #469](https://github.com/convex/better-auth/pull/469) | fix(adapter): paginate unique session tokens in creation order |
 | [convex/better-auth #460](https://github.com/convex/better-auth/pull/460) | Keep token refresh pending during temporary outages |
-| [opentypejs/opentype.js #883](https://github.com/opentypejs/opentype.js/pull/883) | Route ES module consumers to the ESM build |
+| [convex/better-auth #469](https://github.com/convex/better-auth/pull/469) | fix(adapter): paginate unique session tokens in creation order |
+| [convex/better-auth #495](https://github.com/convex/better-auth/pull/495) | fix(adapter): allow creation and expiry range filters together |
 | [convex/convex-backend #631](https://github.com/convex/convex-backend/pull/631) | Fix auth configuration races during token retrieval |
+| [convex/convex-backend #673](https://github.com/convex/convex-backend/pull/673) | fix(cli): resolve hoisted external packages in workspaces |
+| [opentypejs/opentype.js #883](https://github.com/opentypejs/opentype.js/pull/883) | Route ES module consumers to the ESM build |
 | [brijeshb42/monaco-vim #176](https://github.com/brijeshb42/monaco-vim/pull/176) | Handle Vim keys before native editor shortcuts |
 
 ## Closed without merging
