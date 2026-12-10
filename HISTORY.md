@@ -4,7 +4,7 @@
 
 Every public upstream PR, with the most recent merges first. This page refreshes automatically with the profile. A merged PR moves from the open list into the merged history on the next successful sync.
 
-18 pull requests across 10 repositories · 5 merged · 8 open · 5 closed
+18 pull requests across 10 repositories · 6 merged · 7 open · 5 closed
 
 ## Co-authored upstream commits
 
@@ -14,6 +14,7 @@ Every public upstream PR, with the most recent merges first. This page refreshes
 
 | Project / PR | Contribution | Merged on (UTC+8) |
 | --- | --- | --- |
+| [steipete/CodexBar #5298](https://github.com/steipete/CodexBar/pull/5298) | Read Antigravity quota from the official CLI status line | 2026-12-10 |
 | [steipete/CodexBar #5213](https://github.com/steipete/CodexBar/pull/5213) | Add support for the Rex terminal | 2026-12-06 |
 | [steipete/CodexBar #5212](https://github.com/steipete/CodexBar/pull/5212) | Sort providers by next weekly reset | 2026-12-06 |
 | [convex/rag #120](https://github.com/convex/rag/pull/120) | Fix a type-only import for build compatibility | 2026-11-04 |
@@ -24,7 +25,6 @@ Every public upstream PR, with the most recent merges first. This page refreshes
 
 | Project / PR | Contribution |
 | --- | --- |
-| [steipete/CodexBar #5298](https://github.com/steipete/CodexBar/pull/5298) | Read Antigravity quota from the official CLI status line |
 | [convex/better-auth #460](https://github.com/convex/better-auth/pull/460) | Keep token refresh pending during temporary outages |
 | [convex/better-auth #469](https://github.com/convex/better-auth/pull/469) | fix(adapter): paginate unique session tokens in creation order |
 | [convex/better-auth #495](https://github.com/convex/better-auth/pull/495) | fix(adapter): allow creation and expiry range filters together |
