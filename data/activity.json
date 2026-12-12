@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "lifetimeContributions": 15008,
   "lastYearContributions": 11385,
   "anonymousPrivateLastYear": 11262,
@@ -1484,6 +1484,10 @@
     [
       "2026-12-11",
       32
+    ],
+    [
+      "2026-12-12",
+      0
     ]
   ]
 }
