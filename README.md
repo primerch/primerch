@@ -1,8 +1,8 @@
 <picture>
-  <source media="(max-width: 620px) and (prefers-reduced-motion: reduce), (min-width: 768px) and (max-width: 919px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/hero-static-mobile.svg?v=38402dfacf03">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/hero-static.svg?v=9c5caf668255">
-  <source media="(max-width: 620px), (min-width: 768px) and (max-width: 919px)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/hero-mobile.svg?v=c20f1972d7db">
-  <img alt="Reacher. I build SaaS, iOS apps, and tools. Open-source fixes for Convex, OOXML, and emf-converter. GitHub reports 11,545 contributions in the past year. The calendar covers 2025-12-21 through 2026-12-20, with 329 active days. Each bar represents one day. Bar heights use a logarithmic scale." src="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/hero.svg?v=f08c812fa2ae" width="100%">
+  <source media="(max-width: 620px) and (prefers-reduced-motion: reduce), (min-width: 768px) and (max-width: 919px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/hero-static-mobile.svg?v=57db62de8a12">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/hero-static.svg?v=a98b5a47a773">
+  <source media="(max-width: 620px), (min-width: 768px) and (max-width: 919px)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/hero-mobile.svg?v=8fad04c7c793">
+  <img alt="Reacher. I build SaaS, iOS apps, and tools. Open-source fixes for Convex, OOXML, and emf-converter. GitHub reports 11,548 contributions in the past year. The calendar covers 2025-12-21 through 2026-12-20, with 330 active days. Each bar represents one day. Bar heights use a logarithmic scale." src="https://raw.githubusercontent.com/primerch/primerch/main/assets/brand/hero.svg?v=56b2115701ca" width="100%">
 </picture>
 
 [Portfolio](https://reacherw.com/) · [Upstream history](https://github.com/primerch/primerch/blob/main/HISTORY.md)
@@ -34,17 +34,17 @@
 
 ## GitHub activity
 
-**11,545 GitHub contributions in the past year** across **329 active days**. The past-year total includes **11,422 anonymous private contributions**.
+**11,548 GitHub contributions in the past year** across **330 active days**. The past-year total includes **11,425 anonymous private contributions**.
 
-**15,168 lifetime contributions.**
+**15,171 lifetime contributions.**
 
 <details>
 <summary>Language breakdown and counting method</summary>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/extended/stats-dark.svg?v=c142bbcf75ce">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/extended/stats-light.svg?v=f1f65c81bd54">
-  <img alt="GitHub Stats Extended lifetime contributions and public pull requests" src="https://raw.githubusercontent.com/primerch/primerch/main/assets/extended/stats-light.svg?v=f1f65c81bd54" width="400">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/extended/stats-dark.svg?v=6c5c69a79b22">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/extended/stats-light.svg?v=b57d84a3be37">
+  <img alt="GitHub Stats Extended lifetime contributions and public pull requests" src="https://raw.githubusercontent.com/primerch/primerch/main/assets/extended/stats-light.svg?v=b57d84a3be37" width="400">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/primerch/primerch/main/assets/extended/languages-dark.svg?v=5760d7895376">
