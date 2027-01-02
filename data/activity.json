@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "asOf": "2027-01-02",
-  "lifetimeContributions": 15299,
-  "lastYearContributions": 11528,
-  "anonymousPrivateLastYear": 11408,
+  "lifetimeContributions": 15406,
+  "lastYearContributions": 11635,
+  "anonymousPrivateLastYear": 11515,
   "days": [
     [
       "2025-12-28",
@@ -1423,7 +1423,7 @@
     ],
     [
       "2026-12-17",
-      0
+      14
     ],
     [
       "2026-12-18",
@@ -1463,15 +1463,15 @@
     ],
     [
       "2026-12-27",
-      2
+      32
     ],
     [
       "2026-12-28",
-      0
+      25
     ],
     [
       "2026-12-29",
-      0
+      2
     ],
     [
       "2026-12-30",
@@ -1483,11 +1483,11 @@
     ],
     [
       "2027-01-01",
-      0
+      9
     ],
     [
       "2027-01-02",
-      0
+      27
     ]
   ]
 }
